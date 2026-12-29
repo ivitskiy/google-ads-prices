@@ -1,0 +1,210 @@
+country,name,currency,cities,trades
+ad,Andorra,USD,2,1930
+ae,UAE,AED,30,1930
+af,Afghanistan,USD,56,1930
+ag,Antigua and Barbuda,USD,1,1930
+al,Albania,USD,24,1930
+am,Armenia,USD,19,1930
+ao,Angola,USD,133,1930
+ar,Argentina,USD,318,1930
+at,Austria,EUR,24,1930
+au,Australia,AUD,293,1930
+aw,Aruba,USD,4,1930
+az,Azerbaijan,USD,65,1930
+ba,Bosnia and Herzegovina,USD,23,1930
+bb,Barbados,USD,1,1930
+bd,Bangladesh,USD,148,1930
+be,Belgium,EUR,223,1930
+bf,Burkina Faso,USD,74,1930
+bg,Bulgaria,EUR,55,1930
+bh,Bahrain,USD,8,1930
+bi,Burundi,USD,14,1930
+bj,Benin,USD,66,1930
+bn,Brunei,USD,7,1930
+bo,Bolivia,USD,40,1930
+br,Brazil,USD,2280,1930
+bs,Bahamas,USD,4,1930
+bt,Bhutan,USD,4,1930
+bw,Botswana,USD,25,1930
+by,Belarus,USD,56,1930
+bz,Belize,USD,4,1930
+ca,Canada,CAD,302,1930
+cd,Democratic Republic of the Congo,USD,115,1930
+cf,Central African Republic,USD,33,1930
+cg,Republic of the Congo,USD,23,1930
+ch,Switzerland,CHF,74,1930
+ci,Ivory Coast,USD,183,1930
+cl,Chile,USD,143,1930
+cm,Cameroon,USD,87,1930
+cn,China,USD,2105,1930
+co,Colombia,USD,318,1930
+cr,Costa Rica,USD,36,1930
+cu,Cuba,USD,123,1930
+cv,Cabo Verde,USD,4,1930
+cw,Curacao,USD,2,1930
+cy,Cyprus,EUR,15,1930
+cz,Czechia,CZK,118,1930
+de,Germany,EUR,988,1930
+dj,Djibouti,USD,7,1930
+dk,Denmark,DKK,64,1930
+dm,Dominica,USD,1,1930
+do,Dominican Republic,USD,45,1930
+dz,Algeria,USD,295,1930
+ec,Ecuador,USD,71,1930
+ee,Estonia,EUR,7,1930
+eg,Egypt,USD,237,1930
+eh,Western Sahara,USD,4,1930
+er,Eritrea,USD,8,1930
+es,Spain,EUR,555,1930
+et,Ethiopia,USD,233,1930
+fi,Finland,EUR,78,1930
+fj,Fiji,USD,7,1930
+fr,France,EUR,657,1930
+ga,Gabon,USD,15,1930
+gb,UK,GBP,811,1930
+ge,Georgia,USD,17,1930
+gf,French Guiana,USD,5,1930
+gg,Guernsey,USD,1,1930
+gh,Ghana,USD,98,1930
+gi,Gibraltar,USD,1,1930
+gm,Gambia,USD,29,1930
+gn,Guinea,USD,48,1930
+gp,Guadeloupe,USD,9,1930
+gq,Equatorial Guinea,USD,5,1930
+gr,Greece,EUR,117,1930
+gt,Guatemala,USD,102,1930
+gu,Guam,USD,5,1930
+gw,Guinea-Bissau,USD,9,1930
+gy,Guyana,USD,3,1930
+hk,Hong Kong,HKD,136,1930
+hn,Honduras,USD,65,1930
+hr,Croatia,EUR,24,1930
+ht,Haiti,USD,32,1930
+hu,Hungary,HUF,94,1930
+id,Indonesia,USD,448,1930
+ie,Ireland,EUR,40,1930
+il,Israel,ILS,110,1930
+im,Isle of Man,USD,1,1930
+in,India,USD,3754,1930
+iq,Iraq,USD,105,1930
+ir,Iran,USD,425,1930
+is,Iceland,USD,6,1930
+it,Italy,EUR,598,1930
+je,Jersey,USD,1,1930
+jm,Jamaica,USD,12,1930
+jo,Jordan,USD,31,1930
+jp,Japan,USD,1217,1930
+ke,Kenya,USD,120,1930
+kg,Kyrgyzstan,KGS,33,1930
+kh,Cambodia,USD,46,1930
+ki,Kiribati,USD,1,1930
+km,Comoros,USD,3,1930
+kp,North Korea,USD,97,1930
+kr,South Korea,USD,146,1930
+kw,Kuwait,USD,15,1930
+ky,Cayman Islands,USD,2,1930
+kz,Kazakhstan,KZT,85,1930
+la,Laos,USD,18,1930
+lb,Lebanon,USD,17,1930
+lc,Saint Lucia,USD,2,1930
+lk,Sri Lanka,USD,60,1930
+lr,Liberia,USD,16,1930
+ls,Lesotho,USD,11,1930
+lt,Lithuania,EUR,20,1930
+lu,Luxembourg,EUR,3,1930
+lv,Latvia,EUR,14,1930
+ly,Libya,USD,59,1930
+ma,Morocco,USD,176,1930
+mc,Monaco,USD,1,1930
+md,Moldova,USD,22,1930
+me,Montenegro,EUR,8,1930
+mg,Madagascar,USD,106,1930
+mh,Marshall Islands,USD,2,1930
+mk,North Macedonia,USD,36,1930
+ml,Mali,USD,58,1930
+mm,Myanmar,USD,163,1930
+mn,Mongolia,USD,24,1930
+mo,Macao,USD,6,1930
+mp,Northern Mariana Islands,USD,1,1930
+mq,Martinique,USD,8,1930
+mr,Mauritania,USD,26,1930
+mt,Malta,EUR,6,1930
+mu,Mauritius,USD,14,1930
+mv,Maldives,USD,1,1930
+mw,Malawi,USD,23,1930
+mx,Mexico,USD,634,1930
+my,Malaysia,USD,352,1930
+mz,Mozambique,USD,66,1930
+na,Namibia,USD,18,1930
+nc,New Caledonia,USD,3,1930
+ne,Niger,USD,42,1930
+ng,Nigeria,USD,271,1930
+ni,Nicaragua,USD,37,1930
+nl,The Netherlands,EUR,234,1930
+no,Norway,NOK,41,1930
+np,Nepal,USD,46,1930
+nz,New Zealand,NZD,48,1930
+om,Oman,USD,28,1930
+pa,Panama,USD,21,1930
+pe,Peru,USD,139,1930
+pf,French Polynesia,USD,3,1930
+pg,Papua New Guinea,USD,13,1930
+ph,Philippines,USD,522,1930
+pk,Pakistan,USD,382,1930
+pl,Poland,PLN,344,1930
+pr,Puerto Rico,USD,21,1930
+ps,Palestinian Territory,USD,43,1930
+pt,Portugal,EUR,174,1930
+py,Paraguay,USD,30,1930
+qa,Qatar,USD,10,1930
+re,Reunion,USD,14,1930
+ro,Romania,RON,126,1930
+rs,Serbia,USD,51,1930
+rw,Rwanda,USD,45,1930
+sa,Saudi Arabia,USD,96,1930
+sb,Solomon Islands,USD,4,1930
+sc,Seychelles,USD,1,1930
+sd,Sudan,USD,76,1930
+se,Sweden,SEK,99,1930
+sg,Singapore,SGD,32,1930
+si,Slovenia,EUR,9,1930
+sk,Slovakia,EUR,59,1930
+sl,Sierra Leone,USD,13,1930
+sn,Senegal,USD,66,1930
+so,Somalia,USD,42,1930
+sr,Suriname,USD,2,1930
+ss,South Sudan,USD,16,1930
+st,Sao Tome and Principe,USD,1,1930
+sv,El Salvador,USD,35,1930
+sy,Syria,USD,90,1930
+sz,Eswatini,USD,2,1930
+tc,Turks and Caicos Islands,USD,1,1930
+td,Chad,USD,46,1930
+tg,Togo,USD,20,1930
+th,Thailand,THB,297,1930
+tj,Tajikistan,USD,31,1930
+tl,Timor Leste,USD,10,1930
+tm,Turkmenistan,USD,39,1930
+tn,Tunisia,USD,127,1930
+to,Tonga,USD,1,1930
+tr,Turkey,TRY,420,1930
+tt,Trinidad and Tobago,USD,14,1930
+tw,Taiwan,USD,67,1930
+tz,Tanzania,USD,228,1930
+ua,Ukraine,UAH,270,1930
+ug,Uganda,USD,141,1930
+us,USA,USD,3184,1930
+uy,Uruguay,USD,31,1930
+uz,Uzbekistan,UZS,109,1930
+vc,Saint Vincent and the Grenadines,USD,2,1930
+ve,Venezuela,USD,214,1930
+vi,U.S. Virgin Islands,USD,2,1930
+vn,Vietnam,USD,309,1930
+vu,Vanuatu,USD,2,1930
+ws,Samoa,USD,1,1930
+xk,Kosovo,USD,21,1930
+ye,Yemen,USD,25,1930
+yt,Mayotte,USD,5,1930
+za,South Africa,ZAR,302,1930
+zm,Zambia,USD,77,1930
+zw,Zimbabwe,USD,29,1930

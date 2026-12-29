@@ -1,0 +1,1931 @@
+slug,name_en,name_ru,name_uk,event
+dentist,dentist,Стоматология,Стоматологія,lead
+lawyer,lawyer,"Юрист, адвокат","Юрист, адвокат",lead
+plumber,plumber,Сантехник,Сантехнік,lead
+cleaning,house cleaning,Уборка квартир,Прибирання квартир,lead
+renovation,apartment renovation,Ремонт квартир,Ремонт квартир,lead
+accountant,accountant,Бухгалтер,Бухгалтер,lead
+hairdresser,hair salon,"Парикмахерская, салон","Перукарня, салон",lead
+manicure,manicure,Маникюр,Манікюр,lead
+auto-service,auto repair,Автосервис,Автосервіс,lead
+moving,movers,"Переезды, грузчики","Переїзди, вантажники",lead
+english-courses,english classes,Курсы английского,Курси англійської,lead
+tutor,tutor,Репетитор,Репетитор,lead
+re-lawyer,real estate lawyer,Юрист по недвижимости,Юрист з нерухомості,lead
+cafe,cafe,"Кафе, кофейня","Кафе, кав'ярня",lead
+food-delivery,food delivery,Доставка еды,Доставка їжі,order
+online-clothing,online clothing store,Интернет-магазин одежды,Інтернет-магазин одягу,order
+photographer,photographer,Фотограф,Фотограф,lead
+appliance-repair,appliance repair,Ремонт бытовой техники,Ремонт побутової техніки,lead
+windows,window replacement,Окна с установкой,Вікна з установкою,lead
+psychologist,psychologist,Психолог,Психолог,lead
+brows-lashes,brow and lash studio,Брови и ресницы,Брови та вії,lead
+barbershop,barbershop,Барбершоп,Барбершоп,lead
+massage,massage,Массаж,Масаж,lead
+cosmetologist,beautician,Косметолог,Косметолог,lead
+tattoo,tattoo,Тату-салон,Тату-салон,lead
+personal-trainer,personal trainer,Фитнес-тренер,Фітнес-тренер,lead
+yoga,yoga classes,Йога и пилатес,Йога та пілатес,lead
+dance-school,dance classes,Танцы,Танці,lead
+speech-therapist,speech therapist,Логопед,Логопед,lead
+nanny,nanny,Няня,Няня,lead
+pet-grooming,pet grooming,Груминг,Грумінг,lead
+vet-clinic,vet,Ветклиника,Ветклініка,lead
+car-wash,car wash,Автомойка,Автомийка,lead
+tire-service,tire service,Шиномонтаж,Шиномонтаж,lead
+tow-truck,tow truck,Эвакуатор,Евакуатор,lead
+taxi,taxi,Такси,Таксі,lead
+electrician,electrician,Электрик,Електрик,lead
+heating,heating installation,Отопление,Опалення,lead
+air-conditioning,air conditioner,Кондиционеры,Кондиціонери,lead
+roofing,roofing,Кровля,Покрівля,lead
+stretch-ceilings,stretch ceilings,Натяжные потолки,Натяжні стелі,lead
+tiling,tile installation,"Плитка, укладка","Плитка, укладання",lead
+custom-furniture,custom furniture,Мебель на заказ,Меблі на замовлення,lead
+interior-design,interior designer,Дизайн интерьера,Дизайн інтер'єру,lead
+landscaping,landscaping,Ландшафт,Ландшафт,lead
+office-cleaning,office cleaning,Клининг офисов,Клінінг офісів,lead
+dry-cleaning,dry cleaning,Химчистка,Хімчистка,lead
+junk-removal,junk removal,Вывоз мусора,Вивіз сміття,lead
+locksmith,locksmith,Ключи и замки,Ключі та замки,lead
+phone-repair,phone repair,Ремонт телефонов,Ремонт телефонів,lead
+computer-repair,computer repair,Ремонт компьютеров,Ремонт комп'ютерів,lead
+visa-consultant,visa consultant,"Визы, иммиграция","Візи, імміграція",lead
+translator,translation services,Переводчик,Перекладач,lead
+insurance-agent,insurance agent,Страховой агент,Страховий агент,lead
+mortgage-broker,mortgage broker,Ипотечный брокер,Іпотечний брокер,lead
+realtor,real estate agent,Риелтор,Рієлтор,lead
+travel-agency,travel agency,Турагентство,Турагентство,lead
+hostel,hostel,Хостел,Хостел,order
+quest-room,escape room,Квесты,Квести,order
+kids-party,kids party,Детские праздники,Дитячі свята,lead
+videographer,videographer,Видеограф,Відеограф,lead
+event-host,event host,Ведущий,Ведучий,lead
+florist,florist,Цветы,Квіти,order
+custom-cakes,custom cake,Торты на заказ,Торти на замовлення,lead
+catering,catering,Кейтеринг,Кейтеринг,lead
+bakery,bakery,Пекарня,Пекарня,order
+pizzeria,pizza,Пиццерия,Піцерія,order
+clothing-store,clothing store,Магазин одежды,Магазин одягу,order
+shoe-store,shoe store,Магазин обуви,Магазин взуття,order
+jewelry-store,jewelry store,Ювелирный магазин,Ювелірний магазин,order
+cosmetics-store,cosmetics store,Магазин косметики,Магазин косметики,order
+kids-store,kids store,Детские товары,Дитячі товари,order
+pet-store,pet store,Зоотовары,Зоотовари,order
+auto-parts,car parts store,Автозапчасти,Автозапчастини,order
+building-materials,building materials store,Стройматериалы,Будматеріали,order
+print-shop,print shop,"Печать, типография","Друк, друкарня",order
+web-design,website development,Создание сайтов,Створення сайтів,lead
+marketing-agency,marketing agency,Рекламное агентство,Рекламне агентство,lead
+online-courses,online courses,Онлайн-курсы,Онлайн-курси,order
+driving-school,driving school,Автошкола,Автошкола,lead
+notary,notary,Нотариус,Нотаріус,lead
+kids-center,children's development center,Детский центр,Дитячий центр,lead
+fitness-club,gym,"Фитнес-клуб, спортзал","Фітнес-клуб, спортзал",lead
+martial-arts,martial arts classes,"Единоборства, бокс","Єдиноборства, бокс",lead
+swimming,swimming pool,"Бассейн, плавание","Басейн, плавання",lead
+makeup-artist,makeup artist,Визажист,Візажист,lead
+permanent-makeup,permanent makeup,Перманентный макияж,Перманентний макіяж,lead
+optics,optician,"Оптика, очки","Оптика, окуляри",lead
+funeral,funeral services,Ритуальные услуги,Ритуальні послуги,lead
+detailing,car detailing,Детейлинг,Детейлінг,lead
+body-shop,car body repair,Кузовной ремонт,Кузовний ремонт,lead
+metalwork,metal fabrication,"Металлоконструкции, сварка","Металоконструкції, зварювання",lead
+doors,door installation,Двери,Двері,lead
+blinds-curtains,blinds and curtains,Жалюзи и шторы,Жалюзі та штори,lead
+solar-panels,solar panels,Солнечные панели,Сонячні панелі,lead
+painter,house painter,"Маляр, покраска","Маляр, фарбування",lead
+pest-control,pest control,Дезинсекция,Дезінсекція,lead
+handyman,handyman,Муж на час,Чоловік на годину,lead
+nutritionist,nutritionist,"Диетолог, нутрициолог","Дієтолог, нутриціолог",lead
+laser-hair-removal,laser hair removal,Лазерная эпиляция,Лазерна епіляція,lead
+roof-repair,roofer,кровельщик,кровельник,lead
+commercial-roofing,commercial roofer,коммерческий кровельщик,комерційний кровельник,lead
+gutter-installation,gutter installer,монтажник водостоков,монтажник водостоків,lead
+gutter-cleaning,gutter cleaner,чистка водостоков,чищення водостоків,lead
+chimney-sweep,chimney sweep,трубочист,трубочист,lead
+chimney-repair,chimney repair contractor,мастер по ремонту дымоходов,майстер з ремонту димоходів,lead
+fence-installation,fence installer,монтажник заборов,монтажник парканів,lead
+deck-builder,deck builder,строитель террас,будівельник терас,lead
+concrete-contractor,concrete contractor,бетонщик,бетоняр,lead
+epoxy-flooring,epoxy flooring contractor,мастер по эпоксидным полам,майстер із епоксидних підлог,lead
+paving-installation,paver installer,укладчик брусчатки,укладальник бруківки,lead
+masonry-contractor,mason,каменщик,муляр,lead
+retaining-wall-builder,retaining wall builder,мастер по подпорным стенам,майстер із підпірних стін,lead
+stucco-contractor,stucco contractor,штукатур-фасадчик,штукатур-фасадник,lead
+siding-installation,siding installer,монтажник сайдинга,монтажник сайдингу,lead
+drywall-installation,drywall installer,гипсокартонщик,монтажник гіпсокартону,lead
+plasterer,plasterer,штукатур,штукатур,lead
+countertop-installation,countertop installer,монтажник столешниц,монтажник стільниць,lead
+foundation-contractor,foundation contractor,фундаментчик,фундаментник,lead
+foundation-repair,foundation repair contractor,ремонт фундамента,ремонт фундаменту,lead
+basement-waterproofing,basement waterproofing contractor,гидроизоляция подвала,гідроізоляція підвалу,lead
+basement-finishing,basement finishing contractor,отделка подвала,оздоблення підвалу,lead
+demolition-contractor,demolition contractor,демонтаж зданий,демонтаж будівель,lead
+excavation-contractor,excavation contractor,земляные работы,земляні роботи,lead
+dumpster-rental,dumpster rental,аренда контейнера для мусора,оренда контейнера для сміття,lead
+scaffolding,scaffolding company,аренда строительных лесов,оренда будівельних риштовань,lead
+drainage-contractor,drainage contractor,дренаж участка,дренаж ділянки,lead
+window-repair,window repair,ремонт окон,ремонт вікон,lead
+window-tinting,window tinter,мастер по тонировке,майстер з тонування,lead
+awnings-installation,awning installer,монтажник навесов,монтажник навісів,lead
+railing-installation,railing installer,монтажник ограждений,монтажник огороджень,lead
+pressure-washing,pressure washing company,мойка высоким давлением,мийка високим тиском,lead
+fireplace-installation,fireplace installer,мастер по установке каминов,майстер з встановлення камінів,lead
+sauna-builder,sauna builder,мастер по строительству саун,майстер із будівництва саун,lead
+underfloor-heating,underfloor heating installer,монтажник теплого пола,монтажник теплої підлоги,lead
+mold-remediation,mold remediation company,удаление плесени,видалення цвілі,lead
+asbestos-removal,asbestos abatement company,ассбестоудаление,асбестовидлення,lead
+radon-mitigation,radon mitigation contractor,специалист по защите от радона,фахівець із захисту від радону,lead
+soundproofing,soundproofing contractor,мастер по звукоизоляции,майстер із звукоізоляції,lead
+accessibility-remodeling,accessibility remodeling contractor,специалист по адаптации жилья,фахівець із адаптації житла,lead
+damage-restoration,damage restoration contractor,мастер по восстановлению после пожара и затопления,майстер із відновлення після пожежі та затоплення,lead
+post-construction-cleaning,post-construction cleaning contractor,специалист по уборке после ремонта,фахівець із прибирання після ремонту,lead
+historic-restoration,historic restoration contractor,реставратор исторических зданий,реставратор історичних будівель,lead
+diesel-mechanic,diesel mechanic,дизелист,дизеліст,lead
+hybrid-battery-repair,hybrid battery repair technician,мастер по ремонту гибридных батарей,майстер із ремонту гібридних батарей,lead
+pre-purchase-inspection,pre-purchase car inspector,инспектор по предпокупочному осмотру авто,інспектор із передпокупкового огляду авто,lead
+classic-car-restoration,classic car restorer,реставрация классических автомобилей,реставрація класичних автомобілів,lead
+paintless-dent-repair,paintless dent repair,беспокрасочный ремонт вмятин,безфарбовий ремонт вм'ятин,lead
+ecu-tuning,ECU tuning,чип-тюнинг,чип-тюнінг,lead
+ceramic-coating,ceramic coating installer,керамическое покрытие авто,керамічне покриття авто,lead
+boat-detailing,boat detailer,детейлинг лодок,детейлінг човнів,lead
+heavy-duty-towing,heavy duty towing,эвакуация грузовых автомобилей,евакуація вантажних автомобілів,lead
+fleet-maintenance,fleet maintenance,обслуживание автопарка,обслуговування автопарку,lead
+heavy-equipment-repair,heavy equipment mechanic,ремонт спецтехники,ремонт спецтехніки,lead
+rv-repair,rv repair shop,ремонт автодомов,ремонт автобудинків,lead
+motorcycle-repair,motorcycle repair shop,ремонт мотоциклов,ремонт мотоциклів,lead
+powersports-repair,atv and snowmobile repair,ремонт квадроциклов и снегоходов,ремонт квадроциклів і снігоходів,lead
+boat-mechanic,boat mechanic,судовой механик,судновий механік,lead
+motorcycle-dealer,motorcycle dealer,салон мотоциклов,салон мотоциклів,lead
+boat-dealer,boat dealer,продажа катеров и лодок,продаж катерів і човнів,lead
+rv-dealer,rv dealer,салон автодомов,салон автобудинків,lead
+salvage-yard,auto salvage yard,авторазборка,авторозбірка,lead
+car-leasing,car leasing company,автолизинг,автолізинг,lead
+car-import-export,auto import and export company,компания по импорту и экспорту авто,компанія з імпорту та експорту авто,lead
+car-rental,car rental company,автопрокат,автопрокат,lead
+motorcycle-rental,motorcycle rental company,мотопрокат,мотопрокат,lead
+rv-rental,rv rental company,компания по прокату автодомов,компанія з прокату автодомів,lead
+boat-rental,boat rental company,лодочный прокат,човновий прокат,lead
+boat-charter,boat charter company,яхт-чартер,яхт-чартер,lead
+limousine-rental,limousine service,лимузин сервис,лімузин сервіс,lead
+medical-transport,medical transport service,служба медицинского транспорта,служба медичного транспорту,lead
+pet-taxi,pet taxi,такси для животных,таксі для тварин,lead
+courier-service,courier service,курьерская служба,кур'єрська служба,lead
+septic-service,septic pumping,откачка septic/септика,відкачка септика,lead
+air-duct-cleaning,air duct cleaning,чистка воздуховодов,чищення повітропроводів,lead
+water-softener-installation,water softener installation,установка умягчителя воды,установка пом'якшувача води,lead
+generator-installation,generator installer,установщик генератора,встановлювач генератора,lead
+home-theater-installation,home theater installer,специалист по домашнему кинотеатру,спеціаліст із домашнього кінотеатру,lead
+tv-mounting,tv mounting service,монтаж телевизора,монтаж телевізора,lead
+security-system-installation,security system installer,монтажник систем безопасности,монтажник систем безпеки,lead
+automatic-gate-service,automatic gate installer,монтаж автоматических ворот,монтаж автоматичних воріт,lead
+tree-service,tree service company,арборист,арборист,lead
+hardscaping,hardscaping contractor,мощение,мощення,lead
+artificial-turf,artificial turf installer,монтажник искусственного газона,монтажник штучного газону,lead
+snow-removal,snow removal contractor,снегоуборочная компания,снігоприбиральна компанія,lead
+window-cleaning,window cleaner,мойщик окон,мийник вікон,lead
+carpet-cleaning,carpet cleaner,чистильщик ковров,чистильник килимів,lead
+biohazard-cleanup,biohazard cleanup specialist,специалист по биоочистке,фахівець із біоочищення,lead
+sump-pump-installation,sump pump installer,монтажник дренажных насосов,монтажник дренажних насосів,lead
+piano-moving,piano movers,перевозка пианино,перевезення фортепіано,lead
+moving-labor,moving help and packing,помощь при переезде и упаковка,допомога під час переїзду та пакування,lead
+furniture-repair,furniture repair,ремонт мебели,ремонт меблів,lead
+cabinet-refinishing,cabinet refinishing,обновление кухонных шкафов,оновлення кухонних шаф,lead
+drywall-repair,drywall repair,ремонт гипсокартона,ремонт гіпсокартону,lead
+insulation-installation,insulation installation,утепление помещений,утеплення приміщень,lead
+asphalt-paving,asphalt and driveway paving,асфальтирование и укладка асфальта,асфальтування та укладання асфальту,lead
+demolition-service,interior demolition,внутренний демонтаж,внутрішній демонтаж,lead
+skylight-installation-2,skylight installation,установка световых люков,встановлення світлових люків,lead
+holiday-lights,christmas light installer,установщик новогодних гирлянд,встановлювач новорічних гірлянд,lead
+home-accessibility,accessibility contractor,специалист по адаптации жилья,фахівець з адаптації житла,lead
+home-organizer,professional home organizer,организатор пространства,організатор простору,lead
+laundromat,laundromat,прачечная,пральня,lead
+laundry-service,laundry pickup service,прачечная с доставкой,пральня з доставкою,lead
+water-delivery,bottled water delivery,доставка бутилированной воды,доставка бутильованої води,order
+hood-cleaning,restaurant hood cleaner,компания по чистке вытяжек,компанія з чищення витяжок,lead
+bed-bug-treatment,bed bug exterminator,специалист по уничтожению клопов,фахівець зі знищення клопів,lead
+termite-control,termite exterminator,специалист по уничтожению термитов,фахівець зі знищення термітів,lead
+mosquito-control,mosquito control specialist,мастер по обработке от комаров,майстер із обробки від комарів,lead
+wildlife-removal,wildlife removal specialist,мастер по отлову диких животных,майстер із відлову диких тварин,lead
+small-engine-repair,lawn mower mechanic,мастер по ремонту газонокосилок,майстер із ремонту газонокосарок,lead
+car-locksmith,auto locksmith,мастер по автоключам,майстер із автомобільних ключів,lead
+trichologist,trichologist,трихолог,трихолог,lead
+hair-transplant,hair transplant surgeon,хирург по пересадке волос,хірург із пересадки волосся,lead
+piercing,piercer,пирсер,пірсер,lead
+tattoo-removal,tattoo removal specialist,специалист по удалению татуировок,фахівець із видалення татуювань,lead
+scalp-micropigmentation,scalp micropigmentation artist,трихопигментация,трихопігментація,lead
+waxing,waxing salon,шугаринг и депиляция,депіляція,lead
+henna-artist,henna artist,мастер мехенди,майстер мехенді,lead
+permanent-jewelry,permanent jewelry,перманентные украшения,перманентні прикраси,lead
+thai-massage,thai massage therapist,тайский массаж,тайський масаж,lead
+day-spa,day spa,дневной спа,денний спа,lead
+tanning-salon,tanning salon,солярий,солярій,lead
+body-contouring,body contouring specialist,коррекция фигуры,корекція фігури,lead
+weight-loss-clinic,medical weight loss clinic,клиника снижения веса,клініка зниження ваги,lead
+image-consultant,image consultant,имиджконсультант,іміджконсультант,lead
+teeth-whitening,teeth whitening studio,студия отбеливания зубов,студія відбілювання зубів,lead
+emergency-dentist,emergency dentist,стоматолог неотложной помощи,стоматолог невідкладної допомоги,lead
+orthodontist,orthodontist,ортодонт,ортодонт,lead
+dental-implants,dental implants,имплантация зубов,імплантація зубів,lead
+oral-surgeon,oral surgeon,челюстно-лицевой хирург,щелепно-лицевий хірург,lead
+family-doctor,family doctor,семейный врач,сімейний лікар,lead
+pediatrician,pediatrician,педиатр,педіатр,lead
+cardiologist,cardiologist,кардиолог,кардіолог,lead
+dermatologist,dermatologist,дерматолог,дерматолог,lead
+ent-doctor,ent doctor,лор,лор,lead
+gastroenterologist,gastroenterologist,гастроэнтеролог,гастроентеролог,lead
+gynecologist,gynecologist,гинеколог,гінеколог,lead
+urologist,urologist,уролог,уролог,lead
+neurologist,neurologist,невролог,невролог,lead
+endocrinologist,endocrinologist,эндокринолог,ендокринолог,lead
+allergist,allergist,аллерголог,алерголог,lead
+orthopedist,orthopedic doctor,ортопед,ортопед,lead
+ophthalmologist,ophthalmologist,офтальмолог,офтальмолог,lead
+optometrist,optometrist,оптометрист,оптометрист,lead
+lasik-surgery,lasik surgery,ласик,ласик,lead
+podiatrist,podiatrist,подолог,подолог,lead
+psychiatrist,psychiatrist,психиатр,психіатр,lead
+oncologist,oncologist,онколог,онколог,lead
+addiction-rehab,addiction treatment center,центр лечения зависимости,центр лікування залежності,lead
+eating-disorder-treatment,eating disorder treatment center,центр лечения расстройств пищевого поведения,центр лікування розладів харчової поведінки,lead
+hypnotherapy,hypnotherapist,гипнотерапевт,гіпнотерапевт,lead
+physical-therapy,physical therapist,физиотерапевт,фізичний терапевт,lead
+occupational-therapy,occupational therapist,эрготерапевт,ерготерапевт,lead
+chiropractor,chiropractor,хиропрактик,хіропрактик,lead
+osteopath,osteopath,остеопат,остеопат,lead
+pain-management,pain management doctor,врач по лечению боли,лікар з лікування болю,lead
+aba-therapy,aba therapist,специалист aba-терапии,фахівець aba-терапії,lead
+fertility-clinic,fertility clinic,клиника фертильности,клініка фертильності,lead
+midwifery,midwife,акушерка,акушерка,lead
+doula,doula,доула,доула,lead
+lactation-consultant,lactation consultant,консультант по грудному вскармливанию,консультант з грудного вигодовування,lead
+home-care,home care agency,агентство по уходу на дому,агентство домашнього догляду,lead
+assisted-living,assisted living facility,пансионат для пожилых,пансіонат для літніх,lead
+hospice-care,hospice,хоспис,хоспіс,lead
+urgent-care,urgent care clinic,клиника неотложной помощи,клініка невідкладної допомоги,lead
+sleep-clinic,sleep clinic,клиника сна,клініка сну,lead
+vaccination-clinic,vaccination clinic,центр вакцинации,центр вакцинації,lead
+immigration-medical-exam,immigration medical examiner,врач иммиграционной медкомиссии,лікар імміграційної медкомісії,lead
+occupational-health,occupational health clinic,клиника профосмотров,медцентр профоглядів,lead
+pharmacy,pharmacy,аптека,аптека,order
+medical-supply-store,medical supply store,магазин медицинских товаров,магазин медичних товарів,lead
+medical-equipment-rental,medical equipment rental,аренда медицинского оборудования,оренда медичного обладнання,lead
+audiologist,audiologist,сурдолог,сурдолог,lead
+hearing-aid-store,hearing aid store,салон слуховых аппаратов,салон слухових апаратів,lead
+prosthetics-orthotics,prosthetics and orthotics,протезирование и ортезирование,протезування та ортезування,lead
+acupuncturist,acupuncturist,иглотерапевт,іглотерапевт,lead
+naturopath,naturopath,натуропат,натуропат,lead
+medical-marijuana-doctor,medical marijuana doctor,врач по медицинской марихуане,лікар з медичної марихуани,lead
+iv-therapy,iv therapy,iv терапия,iv терапія,lead
+medical-spa,medical spa,медицинский спа,медичний спа,lead
+bariatric-surgery,bariatric surgery,бариатрическая хирургия,баріатрична хірургія,lead
+plastic-surgeon,plastic surgeon,пластический хирург,пластичний хірург,lead
+medical-billing,medical billing service,медицинский биллинг,медичний білінг,lead
+medical-equipment-repair,medical equipment repair,ремонт медицинского оборудования,ремонт медичного обладнання,lead
+restaurant,restaurant,ресторан,ресторан,lead
+bar,bar,бар,бар,lead
+food-truck,food truck operator,фудтракер,фудтракер,lead
+banquet-hall,banquet hall owner,владелец банкетного зала,власник банкетної зали,lead
+mobile-bar,mobile bar owner,владелец мобильного бара,власник мобільного бару,lead
+private-chef,private chef,личный повар,приватний кухар,lead
+meal-prep-service,meal prep chef,повар по заготовкам,кухар із заготівлі їжі,lead
+coffee-roaster,coffee roaster,обжарщик кофе,обсмажувач кави,order
+ice-cream-shop,ice cream shop owner,мороженщик,морозивник,order
+butcher-shop,butcher shop,мясная лавка,м'ясна крамниця,order
+deli,deli,деликатесы,делікатеси,order
+grocery-store,grocery store,продуктовый магазин,продуктовий магазин,order
+liquor-store,liquor store,винный магазин,алкогольний магазин,order
+specialty-food-shop,specialty food shop,специализированный продуктовый магазин,спеціалізований продуктовий магазин,order
+craft-brewery,craft brewery,крафтовая пивоварня,крафтова пивоварня,order
+wedding-catering,wedding caterer,кейтеринг на свадьбу,кейтеринг на весілля,lead
+commercial-kitchen-rental,commercial kitchen rental,аренда коммерческой кухни,оренда комерційної кухні,lead
+restaurant-consultant,restaurant consultant,консультант по ресторанному бизнесу,консультант з ресторанного бізнесу,lead
+office-coffee-service,office coffee service,кофе для офиса,кава для офісу,lead
+ice-supply,ice delivery,доставка льда,доставка льоду,lead
+restaurant-equipment-store,restaurant equipment store,магазин оборудования для ресторанов,магазин обладнання для ресторанів,lead
+bartending-school,bartending school,школа барменов,школа барменів,lead
+homebrew-supply,homebrew store,магазин для домашнего пивоварения,магазин для домашнього пивоваріння,order
+pilates-studio,pilates studio,студия пилатеса,студія пілатесу,lead
+tennis-coach,tennis coach,теннисный тренер,тенісний тренер,lead
+golf-instructor,golf instructor,инструктор по гольфу,інструктор із гольфу,lead
+surf-school,surf school,школа серфинга,школа серфінгу,lead
+kitesurfing-school,kite school,школа кайтсерфинга,школа кайтсерфінгу,lead
+scuba-diving-school,dive school,школа дайвинга,школа дайвінгу,lead
+sailing-school,sailing school,школа парусного спорта,школа вітрильного спорту,lead
+gymnastics-school,gymnastics school,школа гимнастики,школа гімнастики,lead
+ski-school,ski school,горнолыжная школа,гірськолижна школа,lead
+sauna,sauna,сауна,сауна,lead
+trampoline-park,trampoline park,батутный парк,батутний парк,lead
+go-kart-track,go kart track,картинг,картинг,lead
+laser-tag-arena,laser tag,лазертаг,лазертаг,lead
+paintball-field,paintball field,пейнтбол,пейнтбол,lead
+axe-throwing-venue,axe throwing,метание топора,кидання сокири,lead
+bowling-alley,bowling alley,боулинг,боулінг,lead
+billiards-hall,pool hall,бильярдный клуб,більярдний клуб,lead
+ice-skating-rink,ice rink,каток,ковзанка,lead
+climbing-gym,climbing gym,скалодром,скеледром,lead
+vr-arcade,vr arcade,vr клуб,vr клуб,lead
+board-game-cafe,board game cafe,кафе настольных игр,кафе настільних ігор,lead
+mini-golf,mini golf course,мини-гольф,міні-гольф,lead
+shooting-range,shooting range,тир,тир,lead
+comedy-club,comedy club,клуб стендапа,клуб стендапу,lead
+skydiving-center,skydiving center,скайдейтинг-центр,скайдайвінг-центр,lead
+paragliding-flights,paragliding school,школа параглайдинга,школа параглайдингу,lead
+hot-air-balloon-rides,hot air balloon ride,полеты на аэростате,польоти на аеростаті,lead
+pottery-studio,pottery studio,гончарная мастерская,гончарна майстерня,lead
+hotel,hotel,отель,готель,lead
+bed-and-breakfast,bed and breakfast,гостевой дом с завтраком,гостьовий дім зі сніданком,lead
+vacation-rental,vacation rental owner,посуточная аренда жилья,подобова оренда житла,lead
+glamping,glamping site operator,глэмпинг,глемпінг,lead
+campground,campground owner,кемпинг,кемпінг,lead
+sanatorium,sanatorium operator,санаторий,санаторій,lead
+adventure-tours,adventure tour operator,организатор приключенческих туров,організатор пригодницьких турів,lead
+helicopter-tour,helicopter tour operator,организатор вертолетных экскурсий,організатор вертолітних екскурсій,lead
+hunting-guide,hunting guide,охотничий гид,мисливський гід,lead
+fishing-charter,fishing charter captain,рыболовный чартер,рибальський чартер,lead
+yacht-charter,yacht charter operator,яхтенный чартер,яхтовий чартер,lead
+jet-ski-rental,jet ski rental operator,прокат гидроциклов,прокат гідроциклів,lead
+atv-rental,ATV rental,прокат квадроциклов,прокат квадроциклів,lead
+bike-rental,bike rental,прокат велосипедов,прокат велосипедів,lead
+ski-rental,ski rental,прокат лыж,прокат лиж,lead
+music-school,music school,музыкальная школа,музична школа,lead
+art-school,art school,художественная школа,художня школа,lead
+summer-camp,summer camp,летний лагерь,табір відпочинку,lead
+bounce-house-rental,bounce house rental,прокат батутов,прокат батутів,lead
+wedding-dance,wedding dance lessons,свадебный танец,весільний танець,lead
+instrument-repair,instrument repair,ремонт музыкальных инструментов,ремонт музичних інструментів,lead
+family-lawyer,family lawyer,семейный адвокат,сімейний адвокат,lead
+immigration-lawyer,immigration lawyer,иммиграционный адвокат,імміграційний адвокат,lead
+criminal-defense-lawyer,criminal defense lawyer,уголовный адвокат,кримінальний адвокат,lead
+traffic-ticket-lawyer,traffic ticket lawyer,автоадвокат,автоадвокат,lead
+personal-injury-lawyer,personal injury lawyer,адвокат по травмам,адвокат зі збитків здоров'ю,lead
+ssd-lawyer,social security disability lawyer,адвокат по социальному обеспечению,адвокат з соціального забезпечення,lead
+estate-planning-lawyer,estate planning attorney,юрист по наследству,юрист із спадщини,lead
+tax-lawyer,tax attorney,налоговый юрист,податковий юрист,lead
+business-lawyer,small business lawyer,юрист для малого бизнеса,юрист для малого бізнесу,lead
+ip-lawyer,trademark lawyer,юрист по товарным знакам,юрист із товарних знаків,lead
+patent-attorney,patent attorney,патентный юрист,патентний юрист,lead
+family-mediator,family mediator,семейный медиатор,сімейний медіатор,lead
+process-server,process server,процесс-сервер,процес-сервер,lead
+private-investigator,private investigator,частный детектив,приватний детектив,lead
+legal-document-preparation,legal document preparer,подготовка юридических документов,підготовка юридичних документів,lead
+public-adjuster,public adjuster,паблик адджастер,публік адджастер,lead
+loan-signing-agent,loan signing agent,ноутариал сайднинг эйджент,лоун сайднінг агент,lead
+apostille-service,apostille service,апостиль,апостиль,lead
+interpreter,interpreter,переводчик,перекладач,lead
+tax-resolution,tax resolution specialist,налоговый решала,фахівець з податкових проблем,lead
+forensic-accountant,forensic accountant,судебный бухгалтер,судовий бухгалтер,lead
+business-valuation,business valuation,оценка бизнеса,оцінка бізнесу,lead
+fractional-cfo,fractional CFO,финансовый директор на частичной занятости,фінансовий директор на часткову зайнятість,lead
+financial-advisor,financial advisor,финансовый консультант,фінансовий консультант,lead
+credit-repair,credit repair,исправление кредитной истории,виправлення кредитної історії,lead
+debt-settlement,debt settlement,урегулирование долгов,врегулювання боргів,lead
+hard-money-lender,hard money lender,частный денежный займ под залог,приватна грошова позика під заставу,lead
+business-loan-broker,business loan broker,брокер по бизнес-кредитам,брокер з бізнес-кредитів,lead
+factoring-company,invoice factoring,факторинг счетов,факторинг рахунків,lead
+reverse-mortgage,reverse mortgage specialist,специалист по обратной ипотеке,фахівець зі зворотної іпотеки,lead
+life-insurance-agent,life insurance agent,агент по страхованию жизни,агент зі страхування життя,lead
+medicare-agent,Medicare agent,агент Медикэр,агент Медікер,lead
+surety-bond-agent,surety bond agent,агент по поручительским облигациям,агент із поручительських облігацій,lead
+property-management,property manager,управляющий недвижимостью,управитель нерухомості,lead
+commercial-realtor,commercial realtor,коммерческий риэлтор,комерційний рієлтор,lead
+business-broker,business broker,бизнес-брокер,бізнес-брокер,lead
+real-estate-appraiser,real estate appraiser,оценщик недвижимости,оцінювач нерухомості,lead
+cash-home-buyer,cash home buyer,покупка домов за наличные,купівля будинків за готівку,lead
+estate-liquidator,estate liquidator,ликвидация наследственного имущества,ліквідація спадкового майна,lead
+home-stager,home stager,хоумстейджинг,хоумстейджинг,lead
+title-company,title company,титульная компания,титульна компанія,lead
+real-estate-photographer,real estate photographer,фотограф недвижимости,фотограф нерухомості,lead
+architect,architect,архитектор,архітектор,lead
+structural-engineer,structural engineer,конструктор,конструктор,lead
+civil-engineer,civil engineer,инженер-строитель,інженер-будівельник,lead
+construction-estimator,construction estimator,сметчик,кошторисник,lead
+permit-expeditor,permit expeditor,специалист по получению разрешений,фахівець з отримання дозволів,lead
+home-energy-auditor,home energy auditor,энергоаудитор,енергоаудитор,lead
+business-consultant,business consultant,бизнес-консультант,бізнес-консультант,lead
+hr-consultant,HR consultant,HR-консультант,HR-консультант,lead
+it-consultant,IT consultant,IT-консультант,IT-консультант,lead
+environmental-consultant,environmental consultant,экологический консультант,екологічний консультант,lead
+grant-writer,grant writer,грантрайтер,грантрайтер,lead
+jewelry-appraiser,jewelry appraiser,оценщик украшений,оцінювач прикрас,lead
+antique-appraiser,antique appraiser,оценщик антиквариата,оцінювач антикваріату,lead
+equipment-appraiser,equipment appraiser,оценщик оборудования,оцінювач обладнання,lead
+car-appraiser,car appraiser,автооценщик,автооцінювач,lead
+thrift-store,thrift store,секонд-хенд,секонд-хенд,order
+antique-store,antique store,антикварный магазин,антикварний магазин,order
+pawn-shop,pawn shop,ломбард,ломбард,lead
+bridal-shop,bridal shop,свадебный салон,весільний салон,lead
+formalwear-store,formalwear store,магазин вечерней одежды,магазин вечірнього одягу,order
+shoe-repair,shoe repair,ремонт обуви,ремонт взуття,lead
+watch-repair,watch repair,ремонт часов,ремонт годинників,lead
+mattress-store,mattress store,магазин матрасов,магазин матраців,order
+appliance-store,appliance store,магазин бытовой техники,магазин побутової техніки,order
+furniture-store,furniture store,магазин мебели,магазин меблів,order
+office-furniture-store,office furniture store,магазин офисной мебели,магазин офісних меблів,lead
+lighting-store,lighting store,магазин света,магазин світу,order
+hardware-store,hardware store,хозяйственный магазин,господарський магазин,order
+tool-store,tool store,магазин инструментов,магазин інструментів,order
+plumbing-supply-store,plumbing supply store,сантехнический магазин,сантехнічний магазин,lead
+garden-center,garden center,садовый центр,садковий центр,order
+pool-supply-store,pool supply store,магазин товаров для бассейна,магазин товарів для басейну,order
+hydroponics-store,hydroponics store,магазин гидропоники,магазин гідропоніки,order
+hot-tub-store,hot tub store,магазин гидромассажных ванн,магазин гідромасажних ван,lead
+fireplace-store,fireplace store,магазин каминов,магазин камінів,lead
+electronics-store,electronics store,магазин электроники,магазин електроніки,order
+phone-store,cell phone store,магазин мобильных телефонов,магазин мобільних телефонів,order
+camera-store,camera store,магазин фотоаппаратов,магазин фотоапаратів,order
+video-game-store,video game store,магазин видеоигр,магазин відеоігор,order
+bike-shop,bike shop,веломагазин,веломагазин,order
+ski-shop,ski shop,лыжный магазин,лижний магазин,order
+fishing-tackle-shop,tackle shop,рыболовный магазин,рибальський магазин,order
+camping-store,camping store,туристический магазин,туристичний магазин,order
+gun-store,gun shop,оружейный магазин,магазин зброї,order
+golf-shop,golf shop,гольф-магазин,гольф-магазин,order
+scuba-shop,dive shop,дайв-магазин,дайв-магазин,order
+skate-shop,skate shop,скейт-шоп,скейт-шоп,order
+sporting-goods-store,sporting goods store,спортивный магазин,спортивний магазин,order
+fitness-equipment-store,fitness equipment store,магазин тренажеров,магазин тренажерів,order
+tack-shop,tack shop,конный магазин,кінний магазин,order
+toy-store,toy store,магазин игрушек,магазин іграшок,order
+board-game-store,board game store,магазин настольных игр,магазин настільних ігор,order
+hobby-shop,hobby shop,магазин хобби,магазин хобі,order
+comic-store,comic book store,магазин комиксов,магазин коміксів,order
+record-store,record store,магазин виниловых пластинок,магазин вінілових платівок,order
+bookstore,bookstore,книжный магазин,книгарня,order
+musical-instrument-store,musical instrument store,магазин музыкальных инструментов,магазин музичних інструментів,order
+gift-shop,gift shop,магазин подарков,магазин подарунків,order
+party-supply-store,party supply store,магазин товаров для праздника,магазин товарів для свята,order
+trophy-shop,trophy shop,магазин кубков и наград,магазин кубків і нагород,order
+craft-store,craft store,магазин товаров для творчества,магазин товарів для творчості,order
+fabric-store,fabric store,магазин тканей,магазин тканин,order
+metaphysical-store,metaphysical store,эзотерический магазин,езотеричний магазин,order
+vape-shop,vape shop,вейп-шоп,вейп-шоп,order
+cbd-store,cbd store,cbd-магазин,cbd-магазин,order
+supplement-store,supplement store,магазин бадов,магазин бадів,order
+adult-store,adult store,секс-шоп,секс-шоп,order
+online-pet-store,online pet store,онлайн-магазин зоотоваров,онлайн-магазин зоотоварів,order
+motorcycle-parts-shop,motorcycle parts shop,магазин мотозапчастей,магазин мотозапчастин,order
+car-audio-shop,car audio shop,магазин автозвука,магазин автозвуку,order
+candy-store,candy store,магазин сладостей,магазин солодощів,order
+tailor,tailor,ателье,ательє,lead
+picture-framing,picture framer,багетная мастерская,багетна майстерня,lead
+sewing-machine-repair,sewing machine repair technician,мастер по ремонту швейных машин,майстер з ремонту швейних машин,lead
+knife-sharpening,knife sharpener,мастер по заточке ножей,майстер із заточування ножів,lead
+garage-doors,garage door company,специалист по гаражным воротам,спеціаліст із гаражних воріт,lead
+smart-home-installer,smart home installer,мастер по установке умного дома,майстер із встановлення розумного будинку,lead
+adult-education,adult education instructor,преподаватель курсов для взрослых,викладач курсів для дорослих,lead
+private-school,private school,частная школа,приватна школа,lead
+college-admissions-consultant,college admissions consultant,консультант по поступлению,освітній консультант,lead
+ballet-school,ballet school,балетная школа,балетна школа,lead
+drama-classes,acting classes,актерские курсы,акторські курси,lead
+cooking-classes,cooking classes,кулинарные курсы,кулінарні курси,lead
+hockey-school,hockey school,хоккейная школа,хокейна школа,lead
+daycare-center,daycare center,детский сад,дитячий садок,lead
+after-school-program,after school program,группа продленного дня,група подовженого дня,lead
+childbirth-classes,childbirth classes,курсы для беременных,курси для вагітних,lead
+parenting-coach,parenting coach,коуч по родительству,коуч з батьківства,lead
+life-coach,life coach,коуч по жизни,коуч із життя,lead
+career-coach,career coach,карьерный коуч,кар'єрний коуч,lead
+credential-evaluation,credential evaluator,эксперт по оценке дипломов,експерт із оцінювання дипломів,lead
+trade-school,trade school,школа рабочих профессий,школа робітничих професій,lead
+real-estate-school,real estate school,школа риэлторов,школа рієлторів,lead
+cna-training,cna school,школа cna,школа cna,lead
+cosmetology-school,cosmetology school,школа косметологии,школа косметології,lead
+barber-school,barber school,школа барберов,школа барберів,lead
+massage-school,massage therapy school,школа массажа,школа масажу,lead
+security-guard-company,security guard company,охранная фирма,охоронна фірма,lead
+fire-protection-systems,fire protection company,противопожарная фирма,протипожежна фірма,lead
+document-shredding,document shredding service,услуги по уничтожению документов,послуги зі знищення документів,lead
+customs-broker,customs broker,таможенный брокер,митний брокер,lead
+freight-forwarder,freight forwarder,грузоперевозчик-экспедитор,вантажекспедитор,lead
+trucking-company,trucking company,грузоперевозчик,вантажоперевізник,lead
+equipment-rental,equipment rental company,аренда оборудования,оренда обладнання,lead
+event-equipment-rental,event equipment rental,аренда оборудования для мероприятий,оренда обладнання для заходів,lead
+portable-toilet-rental,portable toilet rental,аренда биотуалетов,оренда біотуалетів,lead
+temporary-fence-rental,temporary fence rental,аренда временных заборов,оренда тимчасових парканів,lead
+staffing-agency,staffing agency,кадровое агентство,кадрове агентство,lead
+corporate-training,corporate training,корпоративное обучение,корпоративне навчання,lead
+label-printing,label printing,печать этикеток,друк етикеток,lead
+screen-printing,screen printing and embroidery,шелкография и вышивка,шовкографія та вишивка,lead
+promotional-products,promotional products supplier,сувенирная продукция,сувенірна продукція,lead
+direct-mail,direct mail provider,служба прямой почтовой рассылки,служба прямої поштової розсилки,lead
+copywriter,copywriter,копирайтер,копірайтер,lead
+graphic-designer,graphic designer,графический дизайнер,графічний дизайнер,lead
+exhibition-stand-builder,exhibit builder,застройщик выставочных стендов,забудовник виставкових стендів,lead
+managed-it,managed it provider,it-аутсорсер,it-аутсорсер,lead
+cybersecurity-services,cybersecurity provider,провайдер кибербезопасности,провайдер кібербезпеки,lead
+software-development,custom software developer,компания заказной разработки по,компанія замовної розробки пз,lead
+website-maintenance,website maintenance provider,компания поддержки сайтов,компанія підтримки сайтів,lead
+crm-erp-consultant,crm and erp consultant,консультант по crm и erp,консультант із crm та erp,lead
+pos-systems,pos system dealer,поставщик pos-систем,постачальник pos-систем,lead
+commercial-carpet-cleaning,commercial carpet cleaner,клининг коммерческих ковров,клінінг комерційних килимів,lead
+industrial-cleaning,industrial cleaning company,промышленный клининг,промисловий клінінг,lead
+medical-waste-disposal,medical waste disposal company,утилизация медицинских отходов,утилізація медичних відходів,lead
+commercial-refrigeration,commercial refrigeration company,сервис коммерческого холодильного оборудования,сервіс комерційного холодильного обладнання,lead
+commercial-mover,office moving company,офисный переезд,офісний переїзд,lead
+parking-lot-striping,parking lot striping company,разметка парковки,розмітка парковки,lead
+elevator-maintenance,elevator maintenance company,обслуживание лифтов,обслуговування ліфтів,lead
+facility-management,facility management company,управление объектами,управління об'єктами,lead
+cnc-machining,CNC machine shop,станки с ЧПУ,верстати з ЧПК,lead
+3d-printing-service,3d printing service,3d печать на заказ,3д друк на замовлення,lead
+contract-manufacturing,contract manufacturer,производство на заказ,виробництво на замовлення,lead
+packaging-supplier,packaging supplier,поставщик упаковки,постачальник пакування,lead
+uniform-supplier,workwear and uniform supplier,поставщик рабочей одежды,постачальник робочого одягу,lead
+industrial-equipment-repair,industrial equipment repair,ремонт промышленного оборудования,ремонт промислового обладнання,lead
+industrial-equipment-dealer,industrial equipment dealer,поставщик промышленного оборудования,постачальник промислового обладнання,lead
+calibration-services,calibration service,услуги поверки и калибровки,послуги повірки та калібрування,lead
+concrete-supplier,concrete supplier,поставщик бетона,постачальник бетону,lead
+steel-supplier,steel and rebar supplier,поставщик стали и арматуры,постачальник сталі та арматури,lead
+lumber-yard,lumber yard,лесоторговая база,лісоторговельна база,lead
+electrical-wholesale,electrical wholesaler,оптовая база электротоваров,оптова база електротоварів,lead
+business-insurance,business insurance broker,страховой брокер для бизнеса,страховий брокер для бізнесу,lead
+ag-machinery-dealer,farm machinery dealer,дилер сельхозтехники,дилер сільгосптехніки,lead
+dog-walker,dog walker,выгульщик собак,вигулювач собак,lead
+pet-sitter,pet sitter,петситтер,петситтер,lead
+dog-daycare,dog daycare,дневной центр для собак,денний центр для собак,lead
+dog-boarding,dog boarding kennel,зоогостиница для собак,зооготель для собак,lead
+dog-trainer,dog trainer,кинолог,кінолог,lead
+dog-breeder,dog breeder,заводчик собак,заводчик собак,lead
+cat-breeder,cat breeder,заводчик кошек,заводчик кішок,lead
+bird-breeder,parrot breeder,заводчик попугаев,заводчик папуг,order
+horse-breeder,horse breeder,заводчик лошадей,заводчик коней,lead
+poultry-hatchery,chicken hatchery,птицеферма инкубатор,інкубатор птаха,order
+horse-trainer,horse trainer,тренер лошадей,тренер коней,lead
+farrier,farrier,кузнец,коваль,lead
+equine-dentist,equine dentist,конный стоматолог,конний стоматолог,lead
+horse-boarding,horse boarding stable,конюшня,стайня,lead
+horse-transport,horse transporter,перевозка лошадей,перевезення коней,lead
+riding-lessons,horseback riding lessons,уроки верховой езды,уроки верхової їзди,lead
+trail-rides,trail ride,конная прогулка,кінна прогулянка,lead
+sheep-shearing,sheep shearer,стригальщик овец,стригальник овець,lead
+livestock-hoof-trimming,livestock hoof trimmer,обрезка копытей,обрізання копит,lead
+livestock-transport,livestock hauler,перевозка скота,перевезення худоби,lead
+ai-technician,artificial insemination technician,техник по искусственному осеменению,технік зі штучного осіменіння,lead
+farm-sitting,farm sitter,присмотр за фермой,догляд за фермою,lead
+pet-relocation,pet transporter,перевозчик животных,перевізник тварин,lead
+dog-waste-removal,pooper scooper,уборщик за собаками,спеціаліст із прибирання за собаками,lead
+pet-photography,pet photographer,зоофотограф,зоофотограф,lead
+custom-pet-portraits,pet portrait artist,художник портретов животных,художник портретів тварин,lead
+aquarium-maintenance,aquarium maintenance technician,аквариумист,акваріуміст,lead
+pet-bakery,dog bakery,пекарь для собак,пекар для собак,order
+camera-repair,camera repair technician,мастер по ремонту фотоаппаратов,майстер з ремонту фотоапаратів,lead
+printer-repair,printer and copier technician,мастер по ремонту принтеров и копиров,майстер з ремонту принтерів і копірів,lead
+custom-pc-build,custom PC builder,сборка компьютеров на заказ,збірка комп'ютерів на замовлення,lead
+security-systems-installation,security camera installer,установка видеонаблюдения,встановлення відеоспостереження,lead
+cloud-migration,cloud migration consultant,миграция в облако,міграція в хмару,lead
+mobile-app-development,mobile app developer,разработка мобильных приложений,розробка мобільних додатків,lead
+online-store-development,e-commerce developer,создание интернет-магазина,створення інтернет-магазину,lead
+ui-ux-design,UI UX designer,UI UX дизайнер,UI UX дизайнер,lead
+email-marketing,email marketing specialist,email маркетолог,email маркетолог,lead
+social-media-management,social media manager,SMM специалист,SMM спеціаліст,lead
+technical-writing,technical writer,технический писатель,технічний письменник,lead
+editing-proofreading,proofreader,корректор,коректор,lead
+ghostwriting,ghostwriter,гостврайтер,гострайтер,lead
+resume-writing,resume writer,автор резюме,автор резюме,lead
+business-coaching,online business coach,коуч по бизнесу,бізнес-коуч,lead
+online-store,online store,интернет-магазин,інтернет-магазин,order
+virtual-assistant,virtual assistant,виртуальный ассистент,віртуальний асистент,lead
+voiceover,voiceover artist,диктор,диктор,lead
+product-photography,product photographer,фотограф для товаров,фотограф для товарів,lead
+family-photographer,family photographer,семейный фотограф,сімейний фотограф,lead
+photo-restoration,photo restorer,реставратор фотографий,реставратор фотографій,lead
+custom-portrait-artist,portrait artist,портретист,портретист,lead
+wedding-planner,wedding planner,свадебный организатор,весільний організатор,lead
+wedding-officiant,wedding officiant,ведущий церемонии бракосочетания,ведучий церемонії одруження,lead
+funeral-celebrant,funeral celebrant,ведущий похоронной церемонии,ведучий поховальної церемонії,lead
+wedding-band,live wedding band,свадебная группа,весільний гурт,lead
+wedding-florist,wedding florist,свадебный флорист,весільний флорист,lead
+funeral-flowers,funeral florist,похоронный флорист,похоронний флорист,lead
+event-decorator,event decorator,декоратор мероприятий,декоратор заходів,lead
+photo-booth-rental,photo booth rental,аренда фотобудки,оренда фобудки,lead
+tent-rental,tent rental,аренда шатров и палаток,оренда шатрів і наметів,lead
+party-bus-rental,party bus rental,аренда пати-буса,оренда паті-буса,lead
+formal-wear-rental,suit rental,аренда костюмов,оренда костюмів,lead
+wedding-dress-alterations,wedding dress alterations,подгонка свадебного платья,підгонка весільної сукні,lead
+wedding-dress-preservation,wedding dress preservation,чистка свадебного платья,чистка весільної сукні,lead
+engraving-service,engraving service,гравировка,гравіювання,lead
+embroidery-service,embroidery service,вышивка,вишивка,lead
+custom-tshirt-printing,custom t-shirt printing,печать на футболках,друк на футболках,lead
+key-cutting,key cutting,изготовление ключей,виготовлення ключів,lead
+caricature-artist,caricature artist,карикатурист,карикатурист,lead
+headstone-engraving,memorial stonemason,мастер по памятникам,майстер з пам’ятників,lead
+grave-care,grave care service,уход за могилой,догляд за могилою,lead
+pet-cremation-2,pet cremation service,кремация животных,кремація тварин,lead
+fireworks-show,fireworks company,компания по фейерверкам,компанія з феєрверків,lead
+bouquet-preservation,bouquet preservation,сохранение букетов,збереження букетів,lead
+money-transfer,money transfer service,денежные переводы,грошові перекази,lead
+parcel-shipping-abroad,parcel shipping service,международная доставка посылок,міжнародна доставка посилок,lead
+car-shipping,overseas car shipping,доставка автомобиля за границу,доставка автомобіля за кордон,lead
+truck-dispatch-service,truck dispatcher,диспетчер грузоперевозок,диспетчер вантажоперевезень,lead
+ethnic-grocery-2,eastern european grocery store,магазин русских и восточноевропейских продуктов,магазин російських і східноєвропейських продуктів,order
+gutter-services,gutter contractor,мастер по водостокам,майстер із водостоків,lead
+pool-service,pool technician,мастер по бассейнам,майстер із басейнів,lead
+carpenter,carpenter,плотник,тесляр,lead
+passport-photo,passport photo service,фото на документы,фото на документи,lead
+polygraph-examiner,polygraph examiner,полиграфолог,поліграфолог,lead
+fingerprinting-service,fingerprinting service,снятие отпечатков пальцев,зняття відбитків пальців,lead
+braille-transcriber,braille transcriber,переводчик на шрифт брайля,перекладач на шрифт брайля,lead
+astrologer,astrologer,астролог,астролог,lead
+energy-healer,energy healer,энерготерапевт,енерготерапевт,lead
+feng-shui-consultant,feng shui consultant,консультант по фэншуй,консультант із феншуй,lead
+pet-psychic,pet psychic,животный экстрасенс,тваринний екстрасенс,lead
+bodyguard-service,bodyguard service,услуги телохранителя,послуги охоронця,lead
+security-consultant,security consultant,консультант по безопасности,консультант з безпеки,lead
+safe-technician,safe technician,мастер по ремонту сейфов,майстер з ремонту сейфів,lead
+costume-rental,costume rental,аренда костюмов,оренда костюмів,lead
+hot-tub-rental,hot tub rental,аренда гидромассажной ванны,оренда гідромасажної ванни,lead
+porta-potty-rental,porta potty rental,аренда передвижного туалета,оренда переносного туалета,lead
+heavy-equipment-rental,heavy equipment rental,аренда спецтехники,оренда спецтехніки,lead
+camera-rental,camera rental,аренда фотоаппарата,оренда фотоапарата,lead
+drone-rental,drone rental,аренда квадрокоптера,оренда квадрокоптера,lead
+instrument-rental,musical instrument rental,аренда музыкальных инструментов,оренда музичних інструментів,lead
+scrap-metal-collector,scrap metal recycler,сборщик металлолома,збирач металобрухту,lead
+pallet-recycler,pallet recycler,переработчик поддонов,переробник піддонів,lead
+cardboard-recycling,cardboard recycler,переработчик картона,переробник картону,lead
+cooking-oil-recycling,used cooking oil recycler,сборщик отработанного пищевого масла,збирач відпрацьованої харчової олії,lead
+compost-pickup,compost pickup service,служба вывоза органических отходов,служба вивезення органічних відходів,lead
+print-on-demand,print-on-demand seller,сервис печати по требованию,сервіс друку на вимогу,order
+sticker-label-printing,sticker and label printer,печатник стикеров и этикеток,друкар стікерів і етикеток,lead
+sign-maker,sign maker,изготовитель вывесок,виготовлювач вивісок,lead
+plastic-fabrication,plastic fabricator,изготовитель изделий из пластика,виготовлювач пластикових виробів,lead
+electronics-manufacturing,electronics manufacturer,производитель электроники,виробник електроніки,lead
+cut-and-sew-manufacturing,cut and sew manufacturer,швейное производство,швейне виробництво,lead
+private-label-cosmetics,private label cosmetics manufacturer,производитель косметики под частную марку,виробник косметики під приватну марку,lead
+blacksmith,blacksmith,кузнец,коваль,lead
+chainsaw-carver,chainsaw carver,резчик бензопилой,різбяр бензопилою,lead
+custom-knife-maker,custom knife maker,ножедел,ножівник,lead
+quilter,longarm quilter,мастер лоскутного шитья,майстер лоскутного шиття,lead
+mural-artist,mural artist,художник по муралам,мураліст,lead
+calligrapher,calligrapher,каллиграф,каліграф,lead
+gold-buyer,gold buyer,скупщик золота,скупник золота,lead
+antique-restoration,antique restorer,реставратор антиквариата,реставратор антиквариату,lead
+bookbinder,bookbinder,переплётчик,переплітальник,lead
+monument-maker,monument maker,мастер памятников,майстер пам'ятників,lead
+taxidermist,taxidermist,чучельник,чучельник,lead
+beekeeper,beekeeper,пасечник,пасічник,order
+mushroom-grower,mushroom grower,выращиватель грибов,вирощувач грибів,lead
+maple-syrup-producer,maple syrup producer,производитель кленового сиропа,виробник кленового сиропу,order
+farm-stand,farm stand,фермерская лавка,фермерська лавка,order
+pick-your-own-farm,pick-your-own farm,ферма самосбора,ферма самозбору,lead
+christmas-tree-farm,christmas tree farm,ферма новогодних елок,ферма новорічних ялинок,order
+firewood-supplier,firewood supplier,поставщик дров,постачальник дров,order
+heirloom-seed-seller,heirloom seed seller,продавец семян старинных сортов,продавець насіння старовинних сортів,order
+farm-equipment-mechanic,farm equipment mechanic,механик сельхозтехники,механік сільгосптехніки,lead
+mobile-sawmill,mobile sawmill,мобильная лесопилка,мобільна лісопилка,lead
+piano-tuner,piano tuner,настройщик пианино,настроювач піаніно,lead
+clock-repair,clock repairer,мастер по ремонту часов,майстер із ремонту годинників,lead
+vacuum-repair,vacuum repair,ремонт пылесосов,ремонт пилососів,lead
+small-engine-repair-2,small engine repair,ремонт малых двигателей,ремонт малих двигунів,lead
+bicycle-repair,bicycle repair,ремонт велосипедов,ремонт велосипедів,lead
+pool-table-repair,pool table repair,ремонт бильярдных столов,ремонт більярдних столів,lead
+arcade-machine-repair,arcade machine repair,ремонт игровых автоматов,ремонт ігрових автоматів,lead
+vintage-electronics-repair,vintage electronics repair,ремонт винтажной электроники,ремонт вінтажної електроніки,lead
+custom-jeweler,custom jeweler,ювелир,ювелір,lead
+gunsmith,gunsmith,оружейник,зброяр,lead
+coffee-machine-repair,coffee machine repair technician,мастер по ремонту кофемашин,майстер з ремонту кавомашин,lead
+house-construction,house builder,строитель домов,будівельник будинків,lead
+well-drilling,well driller,бурильщик скважин,бурильник свердловин,lead
+septic-installation,septic system installer,установщик септиков,установлювальник септиків,lead
+auto-glass-2,auto glass installer,автостекольщик,автоскляр,lead
+parcel-pickup-point,parcel pickup point owner,пункт выдачи посылок,пункт видачі посилок,lead
+photo-studio,photo studio owner,владелец фотостудии,власник фотостудії,lead
+dress-rental,dress rental shop owner,владелец проката платьев,власник прокату суконь,lead
+food-wholesale,food wholesaler,оптовик продуктов,гуртовик продуктів,lead
+fireworks-shop,fireworks retailer,владелец магазина пиротехники,власник магазину піротехніки,order
+office-fitout,office build-out contractor,подрядчик по ремонту офисов,підрядник із ремонту офісів,lead
+forklift-repair,forklift mechanic,мастер по ремонту погрузчиков,майстер із ремонту навантажувачів,lead
+network-cabling-3,network cable installer,монтажник сетевого кабеля,монтажник мережевого кабелю,lead
+fiscal-register,cash register technician,кассовый мастер,касовий майстер,lead
+barcode-registration,barcode registration specialist,специалист по регистрации штрихкодов,спеціаліст із реєстрації штрихкодів,lead
+marketplace-manager,marketplace manager,менеджер маркетплейсов,менеджер маркетплейсів,lead
+fulfillment,fulfillment center,фулфилмент центр,фулфілмент центр,lead
+dental-lab,dental laboratory,зуботехническая лаборатория,зуботехнічна лабораторія,lead
+diagnostic-center,diagnostic center,диагностический центр,діагностичний центр,lead
+flooring-installer,flooring installer,мастер по укладке пола,майстер з укладання підлоги,lead
+concrete-cutting-2,concrete cutting contractor,резка бетона,різання бетону,lead
+facade-cleaning,facade cleaning company,клининг фасадов,клінінг фасадів,lead
+upholstery-repair,upholstery repair shop,мастерская ремонта мебели,майстерня ремонту меблів,lead
+mattress-renovation,mattress renovation,ремонт матрасов,ремонт матраців,lead
+graffiti-removal,graffiti removal,удаление граффити,видалення графіті,lead
+transmission-repair,transmission repair,ремонт коробки передач,ремонт коробки передач,lead
+wedding-dress-rental,wedding dress rental,прокат свадебных платьев,прокат весільних суконь,lead
+carpet-store,carpet store,магазин ковров,магазин килимів,order
+gas-cylinder-delivery,gas cylinder delivery,доставка газовых баллонов,доставка газових балонів,order
+marketplace-store,Kaspi seller,селлер на Kaspi,селлер на Kaspi,order
+bazaar-seller,bazaar vendor,продавец на базаре,продавець на базарі,order
+drone-photography,drone photographer,фотограф с дроном,фотограф із дроном,lead
+yurt-rental,yurt owner,владелец юрты,власник юрти,lead
+mobile-sauna,mobile sauna rental owner,владелец мобильной бани,власник мобільної лазні,lead
+baby-equipment-rental,baby gear rental operator,владелец проката детских товаров,власник прокату дитячих товарів,lead
+business-registration,business registration agent,регистрация бизнеса,реєстрація бізнесу,lead
+cadastral-survey,land surveyor,кадастровый инженер,кадастровий інженер,lead
+home-inspector,home inspector,инспектор недвижимости,інспектор нерухомості,lead
+it-support,it support technician,компьютерный мастер,комп'ютерний майстер,lead
+dairy-farm,dairy farm,молочная ферма,молочна ферма,lead
+farm-supply-store,farm supply store,магазин сельскохозяйственных товаров,магазин сільськогосподарських товарів,lead
+greenhouse-builder,greenhouse builder,строительство теплиц,будівництво теплиць,lead
+irrigation,irrigation installer,монтажник оросительных систем,монтажник зрошувальних систем,lead
+barber-supply-store,barber supply store,магазин барберских принадлежностей,магазин барберського приладдя,order
+barge-rental,barge rental company,аренда барж,оренда барж,lead
+barn-builder,barn builder,строитель амбаров,будівельник амбарів,lead
+bathroom-fixtures-store,bathroom fixtures store,магазин сантехники,магазин сантехніки,order
+bathtub-installation-repair,bathtub installer,мастер по установке ванн,майстер із встановлення ванн,lead
+battery-supplier,battery supplier,поставщик аккумуляторов,постачальник акумуляторів,lead
+battery-reconditioning,car battery reconditioning specialist,мастер по восстановлению автомобильных аккумуляторов,майстер із відновлення автомобільних акумуляторів,lead
+battery-store,battery retailer,магазин аккумуляторов,магазин акумуляторів,order
+batting-cage,batting cage operator,оператор бэттинг-кейджа,оператор беттінг-кейджа,lead
+beach-goods-rental,beach rental operator,прокатчик пляжного инвентаря,прокатник пляжного інвентарю,lead
+bearing-supplier,bearing supplier,поставщик подшипников,постачальник підшипників,lead
+beer-line-cleaning,beer line cleaner,мастер по чистке пивных линий,майстер із чищення пивних ліній,lead
+beverage-wholesaler,beverage distributor,поставщик напитков,постачальник напоїв,lead
+belly-dancer,belly dancer,танцовщица восточного танца,танцівниця східного танцю,lead
+beverage-manufacturer,beverage manufacturer,производитель напитков,виробник напоїв,lead
+food-cannery,canned food manufacturer,производитель консервов,виробник консервів,lead
+bicycle-wholesaler,bicycle wholesaler,оптовый поставщик велосипедов,оптовий постачальник велосипедів,lead
+bingo-hall,bingo hall,зал бинго,зал бінго,lead
+biofeedback-therapy,biofeedback therapy,биоуправление,біозворотний зв'язок,lead
+biohazard-car-cleaning,biohazard car cleaning,дезинфекция автомобиля после биозаражения,дезінфекція автомобіля після біозараження,lead
+blind-repair,blind repair,ремонт жалюзи,ремонт жалюзі,lead
+boat-parts-store,boat parts store,магазин запчастей для лодок,магазин запчастин для човнів,order
+boat-builder,custom boat builder,судостроительная компания,суднобудівна компанія,lead
+boat-license-school,boating school,школа вождения катера,школа водіння катера,lead
+boat-storage,boat storage,хранение лодок,зберігання човнів,lead
+boat-surveyor,boat surveyor,судовой surveyor,судновий інспектор,lead
+boat-towing,boat towing,буксировка катеров,буксирування катерів,lead
+trailer-repair,trailer repair,ремонт прицепов,ремонт причепів,lead
+boat-transport,boat transport,перевозка катеров,перевезення катерів,lead
+bonded-warehouse,bonded warehouse,таможенный склад,митний склад,lead
+book-publishing-service,book publisher,издатель,видавець,lead
+book-wholesaler,book wholesaler,книжный оптовик,книжковий оптовик,lead
+call-center-services,call center,колл-центр,кол-центр,lead
+brick-supplier,brick supplier,поставщик кирпича,постачальник цегли,lead
+religious-goods-store,religious goods store,магазин церковной утвари,магазин церковного начиння,order
+bungee-jumping,bungee operator,оператор банджи-джампинга,оператор банджі-джампінгу,lead
+bus-charter-rental,charter bus company,автобусный перевозчик,автобусний перевізник,lead
+business-phone-systems,business phone system installer,установщик телефонных систем,монтажник телефонних систем,lead
+business-plan-writer,business plan writer,разработчик бизнес-планов,розробник бізнес-планів,lead
+business-school,business school,бизнес-школа,бізнес-школа,lead
+cad-drafting,CAD drafter,чертёжник-CAD,чертёжник-КАД,lead
+camper-van-conversion,camper van converter,автоэлектрик-кузовщик по кемперам,майстер з переобладнання кемперів,lead
+canine-hydrotherapy-rehab,canine hydrotherapist,собачий гидротерапевт,собачий гідротерапевт,lead
+cannabis-dispensary,dispensary,диспенсари,диспенсарій,order
+car-accident-doctor,auto injury doctor,врач по автотравмам,лікар з автотравм,lead
+car-auction-agent,car auction agent,автоаукцион-агент,автоаукціон-агент,lead
+car-dealership,car dealer,автосалон,автосалон,lead
+cargo-handling,cargo handling service,грузчик-стивидор,вантажник-стивідор,lead
+carpet-repair,carpet repairer,мастер по ремонту ковров,майстер з ремонту килимів,lead
+carport-builder,carport builder,строитель навесов для авто,будівельник навісів для авто,lead
+cash-and-carry,cash and carry wholesaler,оптовый склад,оптовий склад,lead
+casino,casino,казино,казино,lead
+casket-store,casket store,магазин гробов,магазин трун,lead
+casting-agency,casting agency,кастинговое агентство,кастингове агентство,lead
+catio-builder,catio builder,строитель кошачьих вольеров,будівельник кошачих вольєрів,lead
+cattle-farm,cattle farmer,животновод,тваринник,lead
+caving-guide,caving guide,гид по пещерам,гід по печерах,lead
+cctv-monitoring,cctv monitoring provider,центр мониторинга видеонаблюдения,центр моніторингу відеоспостереження,lead
+central-vacuum-installation,central vacuum installer,монтажник центральных пылесосов,монтажник центральних пилососів,lead
+chemical-wholesaler,chemical distributor,химический дистрибьютор,хімічний дистриб'ютор,lead
+check-cashing,check casher,пункт обналичивания чеков,пункт обготівковування чеків,lead
+cheerleading-classes,cheerleading coach,тренер по чирлидингу,тренер із чирлідингу,lead
+china-repair,china restorer,реставратор фарфора,реставратор порцеляни,lead
+circumcision-clinic,circumcision doctor,клиника обрезания,клініка обрізання,lead
+classic-car-rental,classic car rental company,прокат ретроавтомобилей,прокат ретроавтомобілів,lead
+clothing-designer,fashion designer,дизайнер одежды,дизайнер одягу,lead
+clothing-wholesaler,clothing wholesaler,оптовый поставщик одежды,оптовий постачальник одягу,lead
+cloud-hosting,cloud hosting provider,облачный хостинг,хмарний хостинг,lead
+coin-dealer,coin dealer,нумизмат,нумізмат,lead
+cold-chain-logistics,cold storage and refrigerated transport,холодильный склад и рефрижераторные перевозки,холодильний склад та рефрижераторні перевезення,lead
+commercial-general-contractor,commercial general contractor,генеральный подрядчик,генеральний підрядник,lead
+commercial-diving,commercial diving service,служба коммерческого дайвинга,служба комерційного дайвінгу,lead
+commercial-laundry,commercial laundry service,прачечная для бизнеса,пральня для бізнесу,lead
+commercial-property-inspector,commercial property inspector,инспектор коммерческой недвижимости,інспектор комерційної нерухомості,lead
+commodity-broker,commodity broker,товарный брокер,товарний брокер,lead
+compressor-service,compressor and compressed air service,сервис компрессоров и сжатого воздуха,сервіс компресорів та стисненого повітря,lead
+computer-wholesaler,computer wholesaler,оптовый поставщик компьютеров,оптовий постачальник комп'ютерів,lead
+concierge-service,concierge,консьерж-сервис,консьєрж-сервіс,lead
+concrete-pumping,concrete pump contractor,услуги бетононасоса,послуги бетонасоса,lead
+countertop-repair,countertop repair,ремонт столешниц,ремонт стільниць,lead
+court-reporter,court reporter,судебный стенографист,судовий стенографіст,lead
+coworking-space,coworking space,коворкинг,коворкінг,lead
+cosmetics-wholesaler,cosmetics wholesaler,оптовый поставщик косметики,оптовий постачальник косметики,lead
+exchange-1031-intermediary,1031 exchange intermediary,посредник обмена 1031,посередник обміну 1031,lead
+3d-laser-scanning,3d laser scanning service,компания лазерного 3d-сканирования,компанія лазерного 3d-сканування,lead
+3d-rendering,3d rendering artist,3d-визуализатор,3d-візуалізатор,lead
+ultrasound-studio-3d,3d ultrasound studio,студия 3d-узи,студія 3d-узд,lead
+abortion-clinic,abortion clinic,клиника абортов,клініка абортів,lead
+accent-reduction-coach,accent reduction coach,тренер по снижению акцента,тренер із зменшення акценту,lead
+actuarial-services,actuary,актуарий,актуарій,lead
+adoption-agency,adoption agency,агентство по усыновлению,агентство з усиновлення,lead
+adventure-park,adventure park,парк приключений,парк приключений,lead
+ai-consulting,AI consultant,AI консультант,AI консультант,lead
+air-ambulance,air ambulance,санитарная авиация,санітарна авіація,lead
+air-charter,air charter service,авиачартер,авіачартер,lead
+airbrush-artist,airbrush artist,мастер аэрографного макияжа,майстер аерографного макіяжу,lead
+aircraft-maintenance,aircraft maintenance provider,организация по техническому обслуживанию самолетов,організація з технічного обслуговування літаків,lead
+aircraft-rental,aircraft rental,аренда самолета,оренда літака,lead
+aircraft-parts-supplier,aircraft parts supplier,поставщик авиационных запчастей,постачальник авіаційних запчастин,lead
+airsoft-field,airsoft field,страйкбольное поле,страйкбольне поле,lead
+alarm-monitoring,alarm monitoring service,мониторинг охранной сигнализации,моніторинг охоронної сигналізації,lead
+alpaca-farm-tours,alpaca farm tours,экскурсии на ферму альпак,екскурсії на ферму альпак,lead
+amusement-arcade,amusement arcade,игровой автомат,гральний автомат,lead
+amusement-park,amusement park,парк аттракционов,парк атракціонів,lead
+animal-nutritionist,animal nutritionist,специалист по питанию животных,фахівець з харчування тварин,lead
+animation-studio,animation studio,студия анимации,студія анімації,lead
+appliance-wholesaler,appliance wholesaler,оптовый поставщик бытовой техники,оптовий постачальник побутової техніки,lead
+appliance-delivery,appliance delivery service,служба доставки бытовой техники,служба доставки побутової техніки,lead
+appliance-parts-store,appliance parts store,магазин запчастей для бытовой техники,магазин запчастин для побутової техніки,order
+appliance-rental,appliance rental service,прокат бытовой техники,прокат побутової техніки,lead
+archery-range,archery range,лучный тир,лучний тир,lead
+architectural-salvage-store,architectural salvage store,магазин архитектурного антиквариата,магазин архітектурного антикваріату,lead
+army-surplus-store,army surplus store,магазин армейского секонд-хенда,магазин армійського секонд-хенду,order
+art-gallery,art gallery,художественная галерея,художня галерея,lead
+atm-placement-service,atm placement provider,оператор банкоматов,оператор банкоматів,lead
+auction-house,auction house,аукционный дом,аукціонний дім,lead
+audio-production-studio,recording studio,студия звукозаписи,студія звукозапису,lead
+av-services,AV installer,аудиовизуальное интегратор,AV-інтегратор,lead
+flight-school,flight school,летная школа,льотна школа,lead
+ayurveda-clinic,Ayurveda clinic,аювердический центр,аюрведична клініка,lead
+badminton-court,badminton court,бадминтонный корт,бадмінтонний корт,lead
+bail-bondsman,bail bondsman,агент залога,агент застави,lead
+cranial-helmet-clinic,cranial helmet clinic,клиника корригирующих шлемов,клініка коригуючих шоломів,lead
+credit-counseling,credit counselor,кредитный консультант,кредитний консультант,lead
+cremation-urns,cremation urn shop,магазин урн для кремации,магазин урн для кремації,order
+crop-insurance-agent,crop insurance agent,агент по страхованию урожая,агент зі страхування врожаю,lead
+crowdfunding-consultant,crowdfunding consultant,консультант по краудфандингу,консультант з краудфандингу,lead
+gravel-stone-supplier,gravel and stone supplier,поставщик щебня и гравия,постачальник щебеню та гравію,lead
+cryotherapy,cryotherapy clinic,клиника криотерапии,клініка кріотерапії,lead
+crypto-consulting,crypto consultant,криптоконсультант,криптоконсультант,lead
+currency-exchange,currency exchange,обменник,обмінник,lead
+custom-meat-processing,custom meat processor,мясопереработчик,м'ясопереробник,lead
+nightclub,nightclub,ночной клуб,нічний клуб,lead
+data-entry-service,data entry specialist,оператор ввода данных,оператор введення даних,lead
+matchmaking,matchmaker,сваха,сваха,lead
+debt-collection,debt collector,коллектор,колектор,lead
+discount-store,discount store,дискаунтер,дискаунтер,order
+designated-driver,designated driver,трезвый водитель,тверезий водій,lead
+early-intervention,early intervention specialist,специалист по раннему вмешательству,фахівець із раннього втручання,lead
+dialysis-center,dialysis center,диализный центр,діалізний центр,lead
+digital-signage-installer,digital signage installer,установка цифровых табло,встановлення цифрових вивісок,lead
+dna-testing,DNA testing clinic,ДНК-тест,ДНК-тест,lead
+dock-builder,dock builder,строительство причалов,будівництво причалів,lead
+loading-dock-service,loading dock equipment service,ремонт погрузочных доков,ремонт вантажних доків,lead
+document-scanning-service,document scanning service,сканирование документов,сканування документів,lead
+dot-compliance-consulting,DOT compliance consultant,DOT-консалтинг,DOT-консалтинг,lead
+drone-light-show,drone light show,шоу дронов,шоу дронів,lead
+drug-testing,drug testing clinic,тест на наркотики,тест на наркотики,lead
+ev-charging-station,ev charger installer,установка зарядки для электромобиля,встановлення зарядки для електромобіля,lead
+scooter-dealer,electric scooter shop,магазин электросамокатов,магазин електросамокатів,lead
+electronics-components-wholesale,electronic components supplier,поставщик электронных компонентов,постачальник електронних компонентів,lead
+electronics-repair,electronics repair shop,ремонт электроники,ремонт електроніки,lead
+elevator-installation,elevator installation company,монтаж лифтов,монтаж ліфтів,lead
+embroidery-digitizing,embroidery digitizing service,дизайнизация вышивки,дизайнізація вишивки,lead
+emt-training,emt training center,курсы emt,курси emt,lead
+engineering-consultant,engineering consultant,инженерный консультант,інженер-консультант,lead
+equine-therapy,equine-assisted therapist,специалист по иппотерапии,фахівець з іпотерапії,lead
+erosion-control,erosion control contractor,специалист по противоэрозионным работам,фахівець із протиерозійних робіт,lead
+escrow-service,escrow agent,эскроу-агент,ескроу-агент,lead
+fitness-equipment-repair,fitness equipment repair technician,мастер по ремонту тренажеров,майстер із ремонту тренажерів,lead
+export-crating,export crating company,специалист по экспортной упаковке,фахівець із експортного пакування,lead
+fabric-wholesale,fabric wholesaler,оптовый поставщик тканей,оптовий постачальник тканин,lead
+fastener-supplier,fastener supplier,поставщик крепежа,постачальник кріплення,lead
+falconry-lessons,falconry school,школа соколиной охоты,школа соколиного полювання,lead
+fashion-design-school,fashion design school,школа дизайна одежды,школа дизайну одягу,lead
+fire-show-performer,fire performer,артист огненного шоу,артист вогняного шоу,lead
+fish-breeder,ornamental fish breeder,разводчик аквариумных рыбок,розведувач акваріумних рибок,order
+fish-farm,fish farm,рыбное хозяйство,рибне господарство,lead
+fish-processing,fish processing,услуги по переработке рыбы,послуги з переробки риби,lead
+fishing-pond,pay fishing pond,платный пруд для рыбалки,платний став для рибалки,lead
+floor-stripping-waxing,floor stripping and waxing,шлифовка и полировка полов,шліфування та полірування підлог,lead
+fly-fishing-guide,fly fishing guide,гид по нахлысту,гід з лову на муху,lead
+food-broker,food broker,фуд-брокер,фуд-брокер,lead
+food-safety-consultant,food safety consultant,консультант по пищевой безопасности,консультант з харчової безпеки,lead
+food-processing-equipment-supplier,food processing equipment supplier,поставщик пищевого оборудования,постачальник харчового обладнання,lead
+forest-school,forest school,лесная школа,лісова школа,lead
+freediving-school,freediving school,школа фридайвинга,школа фрідайвінгу,lead
+frozen-food-manufacturing,frozen food manufacturer,производитель замороженных продуктов,виробник заморожених продуктів,lead
+fruit-basket-delivery,fruit basket delivery,доставка фруктовых корзин,доставка фруктових кошиків,order
+fruit-tree-spraying,fruit tree spraying,опрыскивание плодовых деревьев,обприскування плодових дерев,lead
+fuel-delivery,heating oil delivery,доставка печного топлива,доставка печного палива,lead
+fuel-supplier,fuel supplier,поставщик топлива,постачальник палива,lead
+fur-shop,fur coat shop,магазин шуб,магазин шуб,order
+furrier,furrier,меховщик,майстер із хутра,lead
+heating-equipment-supplier,heating equipment supplier,поставщик отопительного оборудования,постачальник опалювального обладнання,lead
+furniture-wholesale,furniture wholesaler,мебельный оптовик,меблевий оптовик,lead
+furniture-rental,furniture rental company,прокат мебели,оренда меблів,lead
+gas-station,gas station,заправка,заправка,lead
+genealogist,genealogist,генеалог,генеалог,lead
+general-contractor,general contractor,генподрядчик,генпідрядник,lead
+geological-survey,geological survey company,геологическая съёмка,геологічна зйомка,lead
+ghost-tours,ghost tour,туры с привидениями,тури з привидами,lead
+gift-delivery,gift delivery,доставка подарков,доставка подарунків,order
+gift-wrapping,gift wrapping service,упаковка подарков,пакування подарунків,lead
+glass-shop,glass shop,стекольная мастерская,скляна майстерня,lead
+glass-partition-installation,glass partition installer,установка стеклянных перегородок,встановлення скляних перегородок,lead
+goat-breeder,goat breeder,разведение коз,розведення кіз,lead
+goat-rental,goat rental,аренда коз для расчистки земли,оренда кіз для розчистки землі,lead
+gold-leafing,gilding company,позолотчик,позолотник,lead
+golf-cart-dealer,golf cart dealership,продавец гольф-каров,продавець гольф-карів,lead
+golf-course,golf course,поле для гольфа,поле для гольфу,lead
+golf-simulator,indoor golf simulator,зал гольф-симуляторов,зал гольф-симуляторів,lead
+grain-bin-installation,grain bin installer,монтаж зернохранилищ,монтаж зерносховищ,lead
+gym-equipment-repair,gym equipment repair company,ремонт тренажеров,ремонт тренажерів,lead
+hair-replacement,hair replacement specialist,специалист по замещению волос,фахівець із заміщення волосся,lead
+hat-maker,hat maker,шляпник,капелюшник,lead
+hazardous-waste-disposal,hazardous waste contractor,утилизатор опасных отходов,утилізатор небезпечних відходів,lead
+health-safety-consultant,health and safety consultant,консультант по охране труда,консультант з охорони праці,lead
+health-coach,health coach,коуч по здоровью,коуч із здоров'я,lead
+helicopter-charter,helicopter charter operator,оператор вертолетных чартеров,оператор вертолітних чартерів,lead
+hematologist,hematologist,гематолог,гематолог,lead
+herb-shop,herbalist,травник,травник,order
+home-elevator-installation,home elevator installer,монтаж домашнего лифта,монтаж домашнього ліфта,lead
+hookah-lounge,hookah lounge,кальянная,кальянна,lead
+hormone-therapy-clinic,hormone therapy clinic,клиника гормональной терапии,клініка гормональної терапії,lead
+horse-arena-builder,horse arena builder,строитель конюшенных арен,будівник кінських арен,lead
+horse-carriage-rides,horse carriage rides,прогулки на конной карете,прогулянки на кінській кареті,lead
+hardware-wholesale,hardware wholesaler,оптовый поставщик крепежа и инструмента,оптовий постачальник кріплення та інструменту,lead
+horse-rehabilitation,horse rehabilitation,реабилитация лошадей,реабілітація коней,lead
+hotel-supply-store,hotel supply store,магазин товаров для отелей,магазин товарів для готелів,lead
+house-sitter,house sitter,няня для дома,нянька для дому,lead
+household-goods-wholesale,household goods wholesaler,оптовый поставщик хозтоваров,гуртовий постачальник госптоварів,lead
+hvac-supply-store,HVAC supply store,поставщик HVAC-оборудования,постачальник HVAC-обладнання,lead
+hydraulic-engineer,hydraulic engineer,инженер-гидравлик,інженер-гідравлік,lead
+hydraulic-equipment-repair,hydraulic repair technician,мастер по ремонту гидравлики,майстер із ремонту гідравліки,lead
+hygiene-products-wholesale,hygiene products wholesaler,оптовый поставщик средств гигиены,гуртовий постачальник засобів гігієни,lead
+hyperbaric-oxygen-therapy,hyperbaric oxygen clinic,центр гипербарической оксигенации,центр гіпербаричної оксигенації,lead
+icon-painter,iconographer,иконописец,іконописець,lead
+ifta-filing-service,IFTA tax preparer,IFTA-консультант,IFTA-консультант,lead
+import-export-consultant,import export consultant,консультант по импорту и экспорту,консультант з імпорту та експорту,lead
+independent-medical-examiner,independent medical examiner,независимый медицинский эксперт,незалежний медичний експерт,lead
+industrial-automation-integrator,industrial automation integrator,интегратор промышленной автоматизации,інтегратор промислової автоматизації,lead
+industrial-coating-contractor,industrial coating contractor,подрядчик по промышленным покрытиям,підрядник із промислових покриттів,lead
+industrial-design-services,industrial designer,промышленный дизайнер,промисловий дизайнер,lead
+industrial-supplies-supplier,industrial supply company,поставщик промышленных товаров,постачальник промислових товарів,lead
+industrial-gas-supplier,industrial gas supplier,поставщик технических газов,постачальник технічних газів,lead
+infectious-disease-doctor,infectious disease doctor,инфекционист,інфекціоніст,lead
+infusion-center,infusion center,центр инфузионной терапии,центр інфузійної терапії,lead
+interior-plant-service,interior landscaper,фитодизайнер,фітодизайнер,lead
+insulation-supply-store,insulation supplier,магазин утеплителя,магазин утеплювача,lead
+internet-cafe,internet cafe,интернет-кафе,інтернет-кафе,lead
+iso-consultant,ISO consultant,ISO консультант,ISO консультант,lead
+janitorial-supply-store,janitorial supply store,магазин уборочного инвентаря,магазин прибирального інвентарю,lead
+japanese-knotweed-removal,Japanese knotweed removal,удаление горца сахалинского,видалення горця сахалінського,lead
+jewelry-wholesale,jewelry wholesaler,оптовая продажа украшений,оптовий продаж прикрас,lead
+karaoke,karaoke,караоке,караоке,lead
+kayak-lessons,kayak instructor,инструктор по каякингу,інструктор з каякінгу,lead
+ketamine-clinic,ketamine clinic,клиника кетаминовой терапии,клініка кетамінової терапії,lead
+keyholding-service,keyholding service,хранение ключей,зберігання ключів,lead
+knife-store,knife store,магазин ножей,магазин ножів,order
+lab-equipment-supplier,laboratory equipment supplier,поставщик лабораторного оборудования,постачальник лабораторного обладнання,lead
+lamp-repair,lamp repair,ремонт ламп,ремонт ламп,lead
+lapidary,lapidary services,ланидная мастерская,ланідна майстерня,lead
+leather-goods-store,leather goods store,магазин кожаных изделий,магазин шкіряних виробів,order
+leather-goods-wholesale,leather goods wholesaler,оптовый поставщик кожаных изделий,оптовий постачальник шкіряних виробів,lead
+leech-therapy,leech therapy,гирудотерапия,гірудотерапія,lead
+lifting-equipment-inspection,lifting equipment inspector,инспектор грузоподъемного оборудования,інспектор вантажопідіймального обладнання,lead
+lightning-protection,lightning protection installer,монтажник молниезащиты,монтажник блискавкозахисту,lead
+linen-rental,linen rental company,компания по прокату текстиля,компанія з прокату текстилю,lead
+lipedema-treatment,lipedema specialist,специалист по липедеме,фахівець із ліпедеми,lead
+live-music-venue,live music venue,клуб живой музыки,клуб живої музики,lead
+livestock-dealer,livestock dealer,торговец скотом,торговець худобою,lead
+living-wall-installation,living wall installer,монтажник зеленых стен,монтажник зелених стін,lead
+loft-boarding,attic flooring installer,монтажник пола на чердаке,монтажник підлоги на горищі,lead
+log-home-builder,log home builder,строительство домов из бревна,будівництво будинків з колоди,lead
+logging-contractor,logging contractor,лесозаготовитель,лісозаготовник,lead
+lost-pet-finder,lost pet finder,поиск пропавших домашних животных,пошук пропалих домашніх тварин,lead
+luggage-repair,luggage repair,ремонт чемоданов,ремонт валіз,lead
+luggage-storage,luggage storage,хранение багажа,камера схову багажу,lead
+machinery-manufacturer,machinery manufacturer,производитель оборудования,виробник обладнання,lead
+machine-tools-supplier,machine tools supplier,поставщик станков,постачальник верстатів,lead
+magic-shop,magic shop,магазин фокусов,магазин фокусів,order
+mailbox-rental,mailbox rental,аренда почтового ящика,оренда поштової скриньки,lead
+manure-hauling,manure hauler,вывоз навоза,вивіз гною,lead
+marble-restoration,marble polisher,полировка мрамора,полірування мармуру,lead
+marina,marina,марина,марина,lead
+market-research,market research agency,агентство маркетинговых исследований,агенція маркетингових досліджень,lead
+measuring-instruments-supplier,measuring instruments supplier,поставщик измерительных приборов,постачальник вимірювальних приладів,lead
+medical-alert-systems,medical alert systems provider,провайдер систем медицинской тревоги,провайдер медичних тривожних систем,lead
+medical-transcription,medical transcription service,служба медицинской транскрипции,служба медичної транскрипції,lead
+memory-care,memory care facility,пансионат для людей с деменцией,пансіонат для людей з деменцією,lead
+metal-building-contractor,metal building contractor,строитель металлических зданий,будівельник металевих будівель,lead
+metal-finishing,metal finisher,мастер по металлопокрытию,майстер із металопокриття,lead
+metal-forging,metal forging and stamping shop,кузнечно-штамповочный цех,ковальсько-штампувальний цех,lead
+foundry,foundry,литейный цех,ливарний цех,lead
+milk-delivery,milk delivery service,доставка молока,доставка молока,lead
+millwright,millwright,монтажник промышленного оборудования,монтажник промислового обладнання,lead
+game-truck,game truck,мобильный игровой грузовик,мобільна ігрова вантажівка,lead
+mobile-home-dealer,mobile home dealer,дилер мобильных домов,дилер мобільних будинків,lead
+mobile-home-park,mobile home park,парк мобильных домов,парк мобільних будинків,lead
+mobile-home-transport,mobile home transporter,перевозка мобильных домов,перевезення мобільних будинків,lead
+modeling-agency,modeling agency,модельное агентство,модельне агентство,lead
+modeling-school,modeling school,школа моделей,школа моделей,lead
+mohel,mohel,моэль,моель,lead
+mold-manufacturing,mold maker,изготовление пресс-форм,виробництво прес-форм,lead
+vehicle-inspection-station,inspection station,станция техосмотра,станція техогляду,lead
+movie-theater,movie theater,кинотеатр,кінотеатр,lead
+music-promotion,music promotion,продвижение музыки,просування музики,lead
+nephrologist,nephrologist,нефролог,нефролог,lead
+ninja-warrior-gym,ninja warrior gym,ниндзя-спортзал,ниндзя-спортзал,lead
+office-equipment-rental,office equipment rental company,компания по аренде оргтехники,компанія з оренди оргтехніки,lead
+office-space-rental,office leasing agent,агент по аренде офисов,агент з оренди офісів,lead
+office-supplies-store,office supplies store,магазин канцелярских товаров,магазин канцелярських товарів,order
+oil-tank-services,oil tank installer,монтажник отопительных резервуаров,майстер з монтажу опалювальних резервуарів,lead
+outdoor-advertising,outdoor advertising agency,агентство наружной рекламы,агентство зовнішньої реклами,lead
+outdoor-kitchen-builder,outdoor kitchen builder,строитель летних кухонь,будівельник літніх кухонь,lead
+packaging-machinery-supplier,packaging machinery supplier,поставщик упаковочного оборудования,постачальник пакувального обладнання,lead
+padel-club,padel club,клуб падела,клуб паделу,lead
+paint-and-sip-studio,paint and sip studio,студия paint and sip,студія paint and sip,lead
+paper-supplier,paper supplier,поставщик бумаги,постачальник паперу,lead
+parasailing,parasailing operator,оператор парасейлинга,оператор парасейлінгу,lead
+passport-renewal-service,passport renewal agent,агент по продлению паспорта,агент із продовження паспорта,lead
+parking-lot,parking operator,оператор парковки,оператор паркування,lead
+permanent-makeup-training,permanent makeup instructor,преподаватель перманентного макияжа,викладач перманентного макіяжу,lead
+pharmaceutical-wholesale,pharmaceutical wholesaler,фармацевтический оптовик,фармацевтичний оптовик,lead
+photo-lab,photo lab,фотолаборатория,фотолабораторія,lead
+photo-scanning,photo scanning service,сервис сканирования фотографий,сервіс сканування фотографій,lead
+physiatrist,physiatrist,врач-реабилитолог,лікар-реабілітолог,lead
+pickleball-coaching,pickleball coach,тренер по пиклболу,тренер з піклболу,lead
+pig-farm,pig farm,свиноводческая ферма,свинарська ферма,lead
+pig-roast-catering,pig roast catering,кейтеринг с жарким из свиньи,кейтеринг з поросям на рожні,lead
+pile-driving,pile driving contractor,забивка свай,забивання паль,lead
+ping-pong-club,table tennis club,клуб настольного тенниса,клуб настільного тенісу,lead
+plastics-wholesale,plastic supplier,оптовый поставщик пластика,оптовий постачальник пластику,lead
+playground-installation,playground installer,установка детских площадок,монтаж дитячих майданчиків,lead
+pool-builder,pool builder,строительство бассейнов,будівництво басейнів,lead
+pool-table-moving,pool table mover,перевозка бильярдных столов,перевезення більярдних столів,lead
+portable-appliance-testing,PAT testing,тестирование переносных электроприборов,тестування переносних електроприладів,lead
+poultry-farm,poultry farm,птичья ферма,пташина ферма,lead
+proctologist,proctologist,проктолог,проктолог,lead
+property-tax-appeal,property tax consultant,консультант по имущественным налогам,консультант з податків на нерухомість,lead
+pr-agency,pr agency,pr-агентство,pr-агентство,lead
+pulmonologist,pulmonologist,пульмонолог,пульмонолог,lead
+pumpkin-patch,pumpkin patch,тыквенная ферма,гарбузова ферма,lead
+rage-room,rage room,комната ярости,кімната люті,lead
+rainwater-harvesting,rainwater harvesting installer,монтажник систем сбора дождевой воды,монтажник систем збору дощової води,lead
+answering-service,telephone answering service,служба приема звонков,служба прийому дзвінків,lead
+repiping,repiping contractor,мастер по замене труб,майстер із заміни труб,lead
+rheumatologist,rheumatologist,ревматолог,ревматолог,lead
+snowmobile-dealer,snowmobile dealer,дилер снегоходов,дилер снігоходів,lead
+snowmobile-rental,snowmobile rental,прокат снегоходов,прокат снігоходів,lead
+snowmobile-tours,snowmobile tour operator,организатор снегоходных туров,організатор снігоходних турів,lead
+sports-field-rental,sports field rental company,оператор спортивных полей,оператор спортивних полів,lead
+sod-farm,sod farm,ферма рулонного газона,ферма рулонного газону,lead
+solar-equipment-supplier,solar equipment supplier,поставщик солнечного оборудования,постачальник сонячного обладнання,lead
+sommelier-service,sommelier service,услуги сомелье,послуги сомельє,lead
+songwriter,songwriter for hire,автор песен на заказ,автор пісень на замовлення,lead
+special-needs-advocate,special needs advocate,адвокат по особым потребностям,адвокат з особливих потреб,lead
+spine-surgeon,spine surgeon,хирург-вертебролог,хірург-вертебролог,lead
+craft-distillery,craft distillery,крафтовая дистиллерия,крафтова дистилерія,order
+sporting-goods-wholesale,sporting goods wholesaler,оптовый поставщик спортивных товаров,оптовий постачальник спортивних товарів,lead
+sports-court-construction,sports court builder,строительство спортивных площадок,будівництво спортивних майданчиків,lead
+sports-medicine-clinic,sports medicine clinic,клиника спортивной медицины,клініка спортивної медицини,lead
+stained-glass-studio,stained glass studio,мастерская витражей,майстерня вітражів,lead
+stone-restoration,stone restoration,реставрация камня,реставрація каменю,lead
+storage-container-rental,storage container rental,аренда складского контейнера,оренда складського контейнера,lead
+self-storage,self storage,индивидуальное хранение,індивідуальне зберігання,lead
+store-fixtures-supplier,store fixtures supplier,поставщик торгового оборудования,постачальник торговельного обладнання,lead
+talent-agency,talent agency,агентство талантов,агентство талантів,lead
+tank-cleaning,tank cleaning service,очистка резервуаров,очищення резервуарів,lead
+telecom-equipment-supplier,telecom equipment supplier,поставщик телекоммуникационного оборудования,постачальник телекомунікаційного обладнання,lead
+terrazzo,terrazzo installer,мастер по терраццо,майстер із терацо,lead
+rigging-services,rigging contractor,такелажная компания,такелажна компанія,lead
+road-construction,road contractor,дорожный подрядчик,дорожній підрядник,lead
+climbing-guide,rock climbing guide,гид по скалолазанию,гід із скелелазіння,lead
+rock-shop,rock shop,магазин камней и минералов,магазин каменів і мінералів,order
+roller-skating-rink,roller rink,роллердром,ролердром,lead
+roommate-matching,roommate matching service,сервис подбора соседей,сервіс підбору сусідів,lead
+rope-access-services,rope access company,компания промышленного альпинизма,компанія промислового альпінізму,lead
+rubber-products-supplier,rubber products supplier,поставщик резиновых изделий,постачальник гумових виробів,lead
+rubber-stamps,rubber stamp maker,изготовление шрифтов и печатей,виготовлення шрифтів та печаток,lead
+rug-repair,rug repair service,ремонт ковров,ремонт килимів,lead
+rv-transport,RV transport service,перевозка автодомов,перевезення автобудинків,lead
+sailmaking,sailmaker,мастер по ремонту парусов,майстер із ремонту парусів,lead
+salon-equipment-supplier,salon equipment supplier,поставщик оборудования для салонов,постачальник обладнання для салонів,lead
+sandblasting,sandblaster,пескоструйщик,піскоструминник,lead
+sash-window-restoration,sash window restorer,специалист по реставрации окон,спеціаліст із реставрації вікон,lead
+satellite-dish-installation,satellite installer,мастер по установке спутниковых антенн,майстер з встановлення супутникових антен,lead
+screen-porch-builder,screen porch builder,строитель веранд с сеткой,будівник веранд із сіткою,lead
+seawall-repair,seawall contractor,подрядчик по ремонту волнорезов,підрядник з ремонту хвилеломів,lead
+seismic-retrofit,seismic retrofit contractor,специалист по сейсмоусилению,фахівець із сейсмопосилення,lead
+senior-care-placement,senior care placement advisor,специалист по подбору пансионов для пожилых,фахівець із підбору пансіонатів для літніх,lead
+senior-move-manager,senior move manager,менеджер по переезду пожилых,менеджер із переїзду літніх,lead
+sewing-machine-store,sewing machine store,магазин швейных машин,магазин швейних машин,order
+sexologist,sexologist,сексолог,сексолог,lead
+shipping-container-supplier,shipping container supplier,поставщик морских контейнеров,постачальник морських контейнерів,lead
+sneaker-cleaning,sneaker cleaning service,мастер по чистке кроссовок,майстер із чистки кросівок,lead
+shower-door-installation,shower door installer,установщик душевых дверей,установник душових дверей,lead
+shrink-wrapping,shrink wrap contractor,подрядчик по термоупаковке,підрядник із термоупакування,lead
+sightseeing-tours,sightseeing tour operator,организатор экскурсий,організатор екскурсій,lead
+skateboarding-school,skateboarding instructor,тренер по скейтбордингу,тренер із скейтбордингу,lead
+skatepark,skatepark,скейтпарк,скейтпарк,lead
+school-transportation,school transportation service,школьная доставка детей,підвезення дітей до школи,lead
+winery,winery,винодельня,винарня,order
+wine-cellar-installation,wine cellar installer,строительство винных погребов,будівництво винних погребів,lead
+virtual-office,virtual office,виртуальный офис,віртуальний офіс,lead
+vision-therapy,vision therapy,визуальная терапия,зорова терапія,lead
+wakeboard-park,wakeboard park,вейкпарк,вейкпарк,lead
+warehouse-racking-installation,warehouse racking installer,монтаж стеллажей для склада,монтаж стелажів для складу,lead
+warehouse-rental,warehouse rental,аренда склада,оренда складу,lead
+water-cooler-rental,water cooler rental company,компания по аренде кулеров,компанія з оренди кулерів,lead
+water-filter-store,water filter shop,магазин фильтров для воды,магазин фільтрів для води,order
+water-tank-cleaning,water tank cleaning company,компания по чистке баков для воды,компанія з чищення баків для води,lead
+water-testing,water testing service,лаборатория анализа воды,лабораторія аналізу води,lead
+waterjet-cutting,waterjet cutting company,компания гидроабразивной резки,компанія гідроабразивного різання,lead
+web-hosting,web hosting provider,хостинг провайдер,хостинг провайдер,lead
+web-accessibility,web accessibility consultant,консультант по доступности сайтов,консультант з доступності сайтів,lead
+weighing-equipment-supplier,weighing equipment supplier,поставщик весового оборудования,постачальник вагового обладнання,lead
+welding-supply-store,welding supply store,магазин сварочного оборудования,магазин зварювального обладнання,order
+wholesale-distributor,wholesale distributor,оптовый поставщик,оптовий постачальник,lead
+wholesale-nursery,wholesale nursery,оптовый питомник растений,оптовий розсадник рослин,lead
+whale-watching-tours,whale watching tour operator,организатор китовых экскурсий,організатор китових екскурсій,lead
+wheelchair-repair,wheelchair repair technician,мастер по ремонту инвалидных колясок,майстер з ремонту інвалідних візків,lead
+wheelchair-van-rental,wheelchair van rental,прокат микроавтобусов для инвалидов,прокат мікроавтобусів для людей з інвалідністю,lead
+wheelchair-van-conversion,wheelchair van conversion,переоборудование автомобилей для инвалидов,переобладнання автомобілів для людей з інвалідністю,lead
+window-screen-repair,window screen repair and installation,ремонт и установка москитных сеток,ремонт і встановлення москітних сіток,lead
+windsurfing-school,windsurfing school,школа виндсерфинга,школа віндсерфінгу,lead
+wound-care-clinic,wound care clinic,клиника лечения ран,клініка лікування ран,lead
+yacht-brokerage,yacht broker,яхт-брокер,яхт-брокер,lead
+sports-club,sports club,спортклуб,спортклуб,lead
+yurt-builder,yurt builder,строитель юрт,будівельник юрт,lead
+textile-manufacturing,textile manufacturer,текстильное производство,текстильне виробництво,lead
+theatrical-costume-supplier,theatrical costume shop,театральный магазин костюмов,театральний магазин костюмів,lead
+thermal-imaging-inspection,thermal imaging inspector,тепловизионное обследование,тепловізійне обстеження,lead
+thread-lift,thread lift,нитевой лифтинг,нитковий ліфтинг,lead
+tire-retreading,tire retreader,восстановление шин,відновлення шин,lead
+tms-therapy,TMS clinic,клиника ТМС-терапии,клініка ТМС-терапії,lead
+tobacco-shop,tobacco shop,табачный магазин,тютюновий магазин,order
+tobacco-wholesale,tobacco wholesaler,оптовый поставщик табака,оптовий постачальник тютюну,lead
+topsoil-delivery,topsoil delivery company,доставка грунта,доставка ґрунту,lead
+trailer-dealer,trailer dealer,продажа прицепов,продаж причепів,lead
+transcription-services,transcription service,услуги транскрибации,послуги транскрибування,lead
+truck-accessories,truck accessories installer,мастер по установке аксессуаров на грузовики,майстер із встановлення аксесуарів на вантажівки,lead
+truck-wash,truck wash operator,мойка грузовиков,мийка вантажівок,lead
+trucking-authority-setup,trucking authority consultant,консультант по trucking authority,консультант із trucking authority,lead
+ugc-creator,ugc creator,ugc-креатор,ugc-креатор,lead
+valet-parking,valet parking operator,оператор валет-паркинга,оператор валет-паркінгу,lead
+van-upfitting,commercial van upfitter,специалист по оснащению коммерческих фургонов,спеціаліст із дооснащення комерційних фургонів,lead
+varicose-vein-treatment,vein specialist,флеболог,флеболог,lead
+vending-machine-operator,vending machine operator,вендинговый оператор,вендинговий оператор,lead
+vending-machine-repair,vending machine repair,ремонт вендинговых автоматов,ремонт вендингових автоматів,lead
+veterinary-pharmacy,vet pharmacy,ветеринарная аптека,ветеринарна аптека,lead
+cost-segregation,cost segregation study,кост-сегрегация,кост-сегрегація,lead
+crane-service,crane service,услуги автокрана,послуги автокрана,lead
+dairy-processing,dairy processor,переработка молока,переробка молока,lead
+dance-troupe,dance troupe,танцевальный коллектив,танцювальний колектив,lead
+data-analysis,data analysis consultant,услуги анализа данных,послуги аналізу даних,lead
+disc-golf-course,disc golf course,поле для диск-гольфа,поле для диск-гольфу,lead
+domestic-abuse-treatment,domestic abuse intervention program,программа коррекции для агрессоров,програма корекції для агресорів,lead
+door-supplier,door supplier,поставщик дверей,постачальник дверей,lead
+doll-repair,doll repair,ремонт кукол,ремонт ляльок,lead
+feeder-insect-breeder,feeder insect breeder,разведение кормовых насекомых,розведення кормових комах,lead
+video-production-company,video production company,видеопродакшн,відеопродакшн,lead
+geothermal-installation,geothermal installer,монтаж геотермального отопления,монтаж геотермального опалення,lead
+home-inventory,home inventory service,инвентаризация дома,інвентаризація дому,lead
+immunologist,immunologist,иммунолог,іммунолог,lead
+internet-service-provider,internet service provider,интернет-провайдер,інтернет-провайдер,lead
+indoor-play-center,indoor play center,детский игровой центр,дитячий ігровий центр,lead
+kids-spa,kids spa,детский спа-салон,дитячий спа-салон,lead
+outdoor-power-equipment-store,outdoor power equipment store,магазин садовой техники,магазин садової техніки,order
+parking-lot-sweeping,parking lot sweeper,уборка парковок,прибирання парковок,lead
+mulch-supplier,mulch supplier,поставщик мульчи,постачальник мульчі,lead
+miniature-painting-service,miniature painter,покраска миниатюр,фарбування мініатюр,lead
+agricultural-contractor,agricultural contractor,сельхозподрядчик,сільгосппідрядник,lead
+nonferrous-metal-supplier,nonferrous metal supplier,поставщик цветных металлов,постачальник кольорових металів,lead
+amusement-equipment-supplier,amusement equipment supplier,поставщик аттракционов,постачальник атракціонів,lead
+animal-massage,animal massage therapist,массажист для животных,масажист для тварин,lead
+architectural-model-making,architectural model maker,архитектурный макетчик,архітектурний макетник,lead
+art-restoration,art restorer,реставратор картин,реставратор картин,lead
+attic-ventilation,attic fan installer,монтаж вентиляции чердака,монтаж вентиляції горища,lead
+vehicle-registration-service,vehicle registration service,услуга регистрации авто,послуга реєстрації авто,lead
+balcony-services,balcony builder,ремонт балконов,ремонт балконів,lead
+betting-shop,betting shop,букмекерская контора,букмекерська контора,lead
+conservatory-builder,conservatory builder,строительство зимних садов,будівництво зимових садів,lead
+consumer-lending,personal loan lender,частные займы,швидкі позики,lead
+aircraft-dealer,aircraft dealer,продажа самолетов,продаж літаків,lead
+traffic-control,traffic control company,организация дорожного движения,організація дорожнього руху,lead
+truck-parts-store,truck parts store,магазин запчастей для грузовиков,магазин запчастин для вантажівок,order
+truck-dealer,truck dealer,дилер грузовиков,дилер вантажівок,lead
+truck-rental,truck rental,аренда грузовиков,оренда вантажівок,lead
+pilot-car-service,pilot car and escort service,сопровождение негабаритных перевозок,супровід негабаритних перевезень,lead
+truss-manufacturing,roof truss manufacturer,производитель стропильных систем,виробник стропильних систем,lead
+turbocharger-repair,turbocharger repair shop,ремонт турбокомпрессоров,ремонт турбокомпресорів,lead
+typewriter-sales-and-repair,typewriter sales and repair,продажа и ремонт пишущих машинок,продаж і ремонт друкарських машинок,lead
+uniform-rental,uniform rental service,аренда форменной одежды,оренда форменного одягу,lead
+used-computer-store,used computer store,магазин б/у компьютеров,магазин б/в комп'ютерів,order
+utility-construction,utility contractor,подрядчик по инженерным сетям,підрядник з інженерних мереж,lead
+ux-research,ux researcher,ux-исследователь,ux-дослідник,lead
+wind-turbine-service,wind turbine technician,техник по ветрогенераторам,технік із вітроустановок,lead
+window-well-installation,window well installer,установщик оконных приямков,встановлювач віконних приямків,lead
+wool-processing,wool processor,переработчик шерсти,переробник вовни,lead
+youth-residential-care,youth residential care provider,оператор группового дома для подростков,оператор групового дому для підлітків,lead
+property-developer,real estate developer,девелопер,девелопер,lead
+psychic-reading,psychic,экстрасенс,екстрасенс,lead
+rd-tax-credit-consulting,r&d tax credit consultant,консультант по налоговому кредиту на ниокр,консультант із податкового кредиту на нддкр,lead
+racetrack,racetrack operator,оператор гоночной трассы,оператор гоночної траси,lead
+railroad-contractor,railroad contractor,подрядчик железнодорожных работ,підрядник залізничних робіт,lead
+retreat-center,retreat center,центр ретритов,центр ретритів,lead
+tamale-maker,tamale maker,производитель тамале,виробник тамале,order
+snack-food-manufacturing,snack food manufacturer,производитель снеков,виробник снеків,lead
+soil-testing,soil testing service,анализ почвы,аналіз ґрунту,lead
+storm-shelter-installation,storm shelter installer,установка штормового убежища,встановлення штормового укриття,lead
+structural-steel-contractor,structural steel contractor,монтажник стальных конструкций,монтажник сталевих конструкцій,lead
+terrarium-builder,terrarium builder,мастер по террариумам,майстер з тераріумів,lead
+thatching,thatcher,мастер по соломенным крышам,майстер з солом'яних дахів,lead
+stand-up-comedian,stand-up comedian,стендап-комик,стендап-комік,lead
+stone-cutting-finishing,stone cutting service,резка камня,різання каменю,lead
+tachograph-installation,tachograph installer,установщик тахографов,встановлювач тахографів,lead
+tire-recycling,tire recycler,утилизатор шин,утилізатор шин,lead
+tire-wholesaler,tire wholesaler,шинный оптовик,шинний оптовик,lead
+toy-wholesaler,toy wholesaler,оптовик игрушек,оптовик іграшок,lead
+zoo-botanical-garden,zoo and botanical garden,зоопарк и ботанический сад,зоопарк і ботанічний сад,lead
+animal-rendering-service,animal rendering service,служба утилизации павших животных,служба утилізації загиблих тварин,lead
+app-store-optimization,aso specialist,aso-специалист,aso-спеціаліст,lead
+art-shipping,art shipper,арт-перевозчик,арт-перевізник,lead
+auto-wholesaler,auto wholesaler,автооптовик,автооптовик,lead
+craft-supplies-wholesaler,craft supplies wholesaler,оптовый поставщик товаров для рукоделия,оптовий постачальник товарів для рукоділля,lead
+custom-bicycle-frame-builder,custom bicycle frame builder,изготовитель велосипедных рам на заказ,виробник велосипедних рам на замовлення,lead
+bollard-installation,bollard installation,установка болнаров,установка болардів,lead
+bottle-redemption-center,bottle redemption center,пункт приёма бутылок и банок,пункт прийму пляшок і банок,lead
+bug-sweep-service,bug sweep service,служба поиска жучков,служба пошуку жучків,lead
+circus-school,circus school,школа циркового искусства,школа циркового мистецтва,lead
+caulking-service,caulking service,услуги герметизации швов,послуги герметизації швів,lead
+cotton-supplier,cotton supplier,поставщик хлопка,постачальник бавовни,lead
+footwear-wholesaler,shoe wholesaler,обувной оптовик,оптовик взуття,lead
+metal-detecting-service,metal detectorist,металлодетекторщик,майстер з пошуку втрачених речей,lead
+bra-fitting,bra fitter,мастер по подбору бюстгальтера,майстер з підбору бюстгальтера,lead
+grain-wholesaler,grain wholesaler,оптовый продавец зерна,оптовий продавець зерна,lead
+ham-radio-shop,ham radio shop,магазин радиолюбительского оборудования,магазин радіолюбительського обладнання,order
+house-moving,house moving service,перемещение дома,переміщення будинку,lead
+hydrographic-survey,hydrographic survey company,гидрографическая surveying-компания,гідрографічна зйомка,lead
+illustrator,illustrator,иллюстратор,ілюстратор,lead
+industrial-piping-contractor,industrial piping contractor,подрядчик по промышленным трубопроводам,підрядник із промислових трубопроводів,lead
+industrial-motor-repair,industrial motor repair shop,ремонт промышленных электродвигателей,ремонт промислових електродвигунів,lead
+invisible-pet-fence,invisible pet fence installer,установка невидимого ограждения для животных,встановлення невидимого паркану для тварин,lead
+kitchen-cabinet-store,kitchen cabinet store,магазин кухонных гарнитуров,магазин кухонних гарнітурів,lead
+music-therapist,music therapist,музыкальный терапевт,музикотерапевт,lead
+event-promoter,event promoter,промоутер мероприятий,промоутер заходів,lead
+dj-service,wedding dj,диджей на праздник,диджей на свято,lead
+coal-mineral-wholesaler,coal supplier,поставщик угля,постачальник вугілля,lead
+ferry-service,ferry service,паромная переправа,паромна переправа,lead
+dam-flood-control-construction,flood control contractor,строительство плотин и противопаводковых сооружений,будівництво гребель і протипаводкових споруд,lead
+communication-tower-construction,tower construction contractor,строительство сотовой связи,будівництво веж мобільного зв'язку,lead
+computer-training,computer classes,курсы компьютерной грамотности,курси комп'ютерної грамотності,lead
+credit-card-processing,credit card processor,эквайринг,еквайринг,lead
+education-consultant,education consultant,консультант по образованию,консультант із освіти,lead
+environmental-remediation,environmental remediation contractor,подрядчик по экологической реабилитации,підрядник з екологічної реабілітації,lead
+firearms-training,firearms instructor,инструктор по огнестрельному оружию,інструктор із вогнепальної зброї,lead
+commercial-kitchen-installation,commercial kitchen installer,монтажник коммерческих кухонь,монтажник комерційних кухонь,lead
+general-surgeon,general surgeon,хирург,хірург,lead
+seo-services,seo specialist,seo-специалист,seo-спеціаліст,lead
+adult-day-care,adult day care center,центр дневного ухода за взрослыми,центр денного догляду за дорослими,lead
+agricultural-consultant,agricultural consultant,сельскохозяйственный консультант,сільськогосподарський консультант,lead
+air-cargo-charter,air cargo charter broker,брокер грузовых авиачартеров,брокер вантажних авіачартерів,lead
+auto-upholstery,auto upholsterer,мастер по перетяжке салона,майстер із перетяжки салону,lead
+auto-rustproofing,rustproofing shop,антикоррозийная обработка,антикорозійна обробка,lead
+background-check-service,background check company,агентство проверки биографии,агентство перевірки біографії,lead
+cad-cam-software-dealer,cad cam reseller,дилер cad cam,дилер cad cam,lead
+zorbing,zorbing operator,зорбинг,зорбінг,lead
+event-singer,event singer,певец на мероприятие,співак на захід,lead
+pageant-organizer,pageant organizer,организатор конкурса красоты,організатор конкурсу краси,lead
+parade-float-builder,parade float builder,изготовитель карнавальных платформ,виробник карнавальних платформ,lead
+paint-store,paint store,магазин красок,магазин фарб,order
+personal-shopper,personal shopper,персональный шоппер,персональний шопер,lead
+outplacement-service,outplacement firm,аутплейсмент,аутплейсмент,lead
+peo-services,PEO provider,кадровый аутсорсинг,кадровий аутсорсинг,lead
+pallet-rental,pallet rental company,аренда поддонов,оренда піддонів,lead
+ndt-services,NDT inspection company,неразрушающий контроль,неруйнівний контроль,lead
+environmental-remediation-2,environmental remediation company,ремедиация,ремедіація,lead
+pacemaker-monitoring,pacemaker monitoring service,мониторинг кардиостимулятора,моніторинг кардіостимулятора,lead
+plasma-donation-center,plasma donation center,центр донорской плазмы,центр донорської плазми,lead
+residential-mental-health-facility,residential mental health facility,психиатрический стационар,психіатричний стаціонар,lead
+ski-resort,ski resort,горнолыжный курорт,лижний курорт,lead
+smoking-cessation-program,smoking cessation program,программа отказа от курения,програма відмови від паління,lead
+soil-remediation,truck driving school,подрядчик по очистке почвы,підрядник з очищення ґрунту,lead
+sports-equipment-rental,sports equipment rental shop,прокат спортивного инвентаря,прокат спортивного інвентарю,lead
+study-abroad-program,study abroad program provider,провайдер программ обучения за границей,провайдер програм навчання за кордоном,lead
+telecom-reseller,telecom reseller,телеком-реселлер,телеком-реселер,lead
+ticket-broker,ticket broker,билетный брокер,квитковий брокер,lead
+trade-show-organizer,trade show organizer,организатор выставок,організатор виставок,lead
+cdl-truck-driving-school,truck driving school,школа вождения грузовиков,школа водіння вантажівок,lead
+utility-locating-service,utility locating company,компания по поиску подземных коммуникаций,компанія з пошуку підземних комунікацій,lead
+wallpaper-installation,wallpaper installer,мастер по поклейке обоев,майстер із поклейки шпалер,lead
+party-entertainer,party entertainer,аниматор на праздник,аніматор на свято,lead
+video-digitization,video transfer service,перезапись видео на диск,перезапис відео на диск,lead
+visual-merchandising,visual merchandiser,визуальный мерчандайзинг,візуальний мерчандайзинг,lead
+art-therapy,art therapist,арт-терапевт,арт-терапевт,lead
+marine-salvage,marine salvage company,спасение судов,рятування суден,lead
+stock-broker,stockbroker,фондовый брокер,фондовий брокер,lead
+periodical-publishing,magazine publisher,издатель журналов,видавець журналів,lead
+testing-lab,testing laboratory,испытательная лаборатория,випробувальна лабораторія,lead
+theater-venue,theater venue,театральная площадка,театральна площадка,lead
+pond-maintenance,pond maintenance service,обслуживание прудов,обслуговування ставків,lead
+pet-cemetery,pet cemetery,кладбище для домашних животных,кладовище для домашніх тварин,lead
+motivational-speaker,motivational speaker,мотивационный спикер,мотиваційний спікер,lead
+survival-training,survival school,школа выживания,школа виживання,lead
+veterinary-laboratory,veterinary laboratory,ветеринарная лаборатория,ветеринарна лабораторія,lead
+aerial-advertising,aerial advertising,аэрореклама,аерореклама,lead
+agricultural-drone-spraying,agricultural drone spraying,опрыскивание полей дронами,обприскування полів дронами,lead
+fixed-base-operator,fixed base operator,фиксированная база оператора,фіксована база оператора,lead
+aircraft-ferrying,aircraft ferry service,перегон самолетов,перегони літаків,lead
+aircraft-hangar-rental,aircraft hangar rental,аренда ангара для самолета,оренда ангара для літака,lead
+ambulatory-surgery-center,outpatient surgery center,амбулаторный хирургический центр,амбулаторний хірургічний центр,lead
+arbitration-service,arbitration and mediation service,арбитраж и медиация,арбітраж і медіація,lead
+balloon-delivery,balloon delivery service,доставка воздушных шаров,доставка повітряних куль,order
+drum-reconditioning,drum reconditioner,восстановление бочек,відновлення бочок,lead
+cargo-surveyor,cargo surveyor,сюрвейер,сюрвейєр,lead
+cemetery,cemetery,кладбище,цвинтар,lead
+diy-auto-garage,self-service garage,автосервис самообслуживания,автосервіс самообслуговування,lead
+dredging-service,dredging contractor,дноуглубительная компания,дноочисна компанія,lead
+glassware-kitchenware-store,kitchenware store,магазин посуды,магазин посуду,order
+backyard-ice-rink,backyard ice rink installer,установка катка во дворе,каток у дворі,lead
+bait-farm,bait farm,рыболовная база с живцом,господарство живця,order
+barbecue-store,barbecue store,магазин мангалов и грилей,магазин мангалів і грилів,order
+beauty-salon-rental,salon suite rental,аренда кресла в салоне,оренда крісла в салоні,lead
+beekeeping-supply-store,beekeeping supply store,магазин пчеловодства,магазин бджільництва,order
+benefits-assistance,benefits application help,помощь с оформлением пособий,допомога з оформленням допомоги,lead
+brand-consultant,branding consultant,бренд-консультант,бренд-консультант,lead
+breathwork-sessions,breathwork facilitator,брюс-дыхание ведущий,ведучий дихальних практик,lead
+barista-training,barista trainer,школа бариста,школа бариста,lead
+baseball-training,baseball trainer,тренер по бейсболу,тренер з бейсболу,lead
+basketball-training,basketball coach,тренер по баскетболу,тренер з баскетболу,lead
+bid-writing,bid writer,специалист по тендерам,тендерний спеціаліст,lead
+vehicle-storage,vehicle storage,хранение автомобилей,зберігання автомобілів,lead
+car-wash-equipment-supplier,car wash equipment supplier,поставщик оборудования для автомойки,постачальник обладнання для автомийки,lead
+carbon-accounting,carbon accounting consultant,консультант по углеродному учету,консультант з вуглецевого обліку,lead
+cardiac-surgeon,cardiac surgeon,кардиохирург,кардіохірург,lead
+care-farming,care farm,социальная ферма,соціальна ферма,lead
+casino-party-rental,casino party rental,аренда оборудования для казино-вечеринки,оренда обладнання для казино-вечірки,lead
+nonprofit-compliance,nonprofit compliance consultant,консультант по соответствию требованиям для НКО,консультант із відповідності вимогам для ГО,lead
+chemical-regulatory-consultant,chemical regulatory consultant,консультант по химическому регулированию,консультант з хімічного регулювання,lead
+chicken-coop-builder,chicken coop builder,мастер по строительству курятников,майстер із будівництва курників,lead
+chess-lessons,chess coach,шахматный тренер,шаховий тренер,lead
+citizenship-test-prep,citizenship test tutor,репетитор по тесту на гражданство,репетитор із тесту на громадянство,lead
+cleanroom-services,cleanroom contractor,подрядчик по чистым помещениям,підрядник із чистих приміщень,lead
+colon-hydrotherapy,colon hydrotherapist,гидроколонотерапевт,гідроколонотерапевт,lead
+commercial-water-treatment,commercial water treatment specialist,специалист по водоподготовке,спеціаліст із водопідготовки,lead
+container-conversion,shipping container converter,мастер по переделке контейнеров,майстер із переробки контейнерів,lead
+corporate-event-planner,corporate event planner,организатор корпоративных мероприятий,організатор корпоративних заходів,lead
+factory-tours,food factory tour operator,организатор экскурсий на пищевые производства,організатор екскурсій на харчові виробництва,lead
+forestry-consultant,forestry consultant,лесной консультант,лісовий консультант,lead
+thermal-baths,thermal baths,,,lead
+event-planner,event planner,организатор мероприятий,організатор заходів,lead
+team-building-events,team building company,организация тимбилдинга,організація тімбілдингу,lead
+exotic-dancer-events,exotic dancer agency,агентство экзотических танцоров,агентство екзотичних танцюристів,lead
+accident-reconstruction,accident reconstruction expert,эксперт по реконструкции ДТП,експерт з реконструкції ДТП,lead
+adas-calibration,ADAS calibration shop,калибровка ADAS,калібрування ADAS,lead
+ag-inputs-wholesaler,agricultural inputs supplier,поставщик агровходов,постачальник агровходів,lead
+business-software,business software company,разработчик бизнес-программ,розробник бізнес-програм,lead
+animal-talent-agency,animal talent agency,агентство животных-актеров,агентство тварин-акторів,lead
+baby-sleep-consultant,baby sleep consultant,консультант по детскому сну,консультант із дитячого сну,lead
+crane-maintenance-repair,crane repair company,ремонт кранов,ремонт кранів,lead
+cultural-orientation-coach,cultural orientation coach,консультант по культурной адаптации,консультант з культурної адаптації,lead
+curtain-wall-installation,curtain wall installer,монтажник витражных фасадов,монтажник вітражних фасадів,lead
+custom-shoemaker,custom shoemaker,сапожник на заказ,швець на замовлення,lead
+custom-car-builder,custom car builder,сборщик кастомных автомобилей,збиральник кастомних автомобілів,lead
+driveaway-service,vehicle delivery service,доставка автомобиля,доставка автомобіля,lead
+death-doula,death doula,сопровождающий умирающих,супровідник помираючого,lead
+deer-elk-farm,deer farm,оленеводческая ферма,оленярська ферма,lead
+food-plot-planting,food plot planting service,засевание кормовых полос,засівання кормових смуг,lead
+denturist,denturist,зубной техник,зубний технік,lead
+digital-forensics-ediscovery,digital forensics expert,цифровой криминалист,цифровий криміналіст,lead
+domain-name-broker,domain broker,доменный брокер,доменний брокер,lead
+dove-release-service,dove release specialist,организатор выпуска голубей,організатор випуску голубів,lead
+drone-pilot-school,drone pilot school,школа пилотов дронов,школа пілотів дронів,lead
+electronics-recycling,electronics recycler,переработчик электроники,переробник електроніки,lead
+food-truck-builder,food truck builder,производитель фудтраков,виробник фудтраків,lead
+food-waste-collection,food waste collector,сборщик пищевых отходов,збирач харчових відходів,lead
+foraging-guide,foraging guide,гид по дикоросам,гід із дикоросів,lead
+forensic-document-examiner,forensic document examiner,судебный эксперт по документам,судовий експерт із документів,lead
+forest-bathing-guide,forest bathing guide,гид по синрин-йоку,гід із синрин-йоку,lead
+gis-mapping,gis mapping specialist,гис специалист,гіс спеціаліст,lead
+formwork-supplier,formwork supplier,поставщик опалубки,постачальник опалубки,lead
+foster-care-agency,foster care agency,агентство приемных семей,агентство прийомних родин,lead
+fountain-pen-repair,fountain pen repairer,мастер по ремонту перьевых ручек,майстер з ремонту перових ручок,lead
+fractional-cmo,fractional cmo,фракционный cmo,фракційний cmo,lead
+fractional-cto,fractional cto,фракционный cto,фракційний cto,lead
+franchise-consultant,franchise consultant,консультант по франшизам,консультант з франшиз,lead
+freight-audit-and-claims,freight audit service,аудит грузоперевозок,аудит вантажоперевезень,lead
+freight-broker-training,freight broker training,обучение фрахтовых брокеров,навчання фрахтових брокерів,lead
+fruit-pressing,fruit pressing service,услуги прессования фруктов,послуги пресування фруктів,lead
+fundraising-consultant,fundraising consultant,консультант по фандрайзингу,консультант із фандрейзингу,lead
+funeral-musician,funeral musician,музыкант на похороны,музикант на похорон,lead
+game-development,game development studio,студия разработки игр,студія розробки ігор,lead
+garage-storage,garage storage installer,установка систем хранения в гараже,монтаж систем зберігання в гаражі,lead
+garment-dyeing,garment dyer,мастер по окрашиванию одежды,майстер із фарбування одягу,lead
+gdpr-consulting,GDPR consultant,консультант по GDPR,консультант з GDPR,lead
+genetic-counselor,genetic counselor,врач-генетик,лікар-генетик,lead
+glider-flights,glider pilot,пилот планера,пілот планера,lead
+golf-course-construction,golf course builder,компания по строительству гольф-полей,компанія з будівництва гольф-полів,lead
+golf-net-installation,golf net installer,установщик сеток для гольфа,монтажник сіток для гольфу,lead
+google-ads-management,Google Ads manager,специалист по Google Ads,спеціаліст із Google Ads,lead
+grain-storage-services,grain elevator operator,оператор зернохранилища,оператор елеватора,lead
+grease-trap-cleaning,grease trap cleaner,мастер по чистке жироуловителей,майстер із чищення жировловлювачів,lead
+handwriting-analysis,handwriting analyst,графолог,графолог,lead
+hang-gliding,hang gliding instructor,инструктор по дельтапланеризму,інструктор із дельтапланеризму,lead
+heavy-equipment-training,heavy equipment instructor,инструктор по спецтехнике,інструктор із спецтехніки,lead
+heavy-haul-transport,heavy haul carrier,перевозчик негабаритных грузов,перевізник негабаритних вантажів,lead
+hijama-cupping,hijama practitioner,мастер хиджамы,майстер хіджами,lead
+craft-classes,craft classes,мастер-классы по рукоделию,майстер-класи з рукоділля,lead
+emergency-supply-store,emergency supply store,магазин выживания,магазин виживання,order
+emergency-vet,emergency vet,экстренный ветеринар,екстрений ветеринар,lead
+emf-testing,emf tester,замер электромагнитного излучения,замір електромагнітного випромінювання,lead
+esa-letter-service,esa letter service,письмо для животного эмоциональной поддержки,лист для тварини емоційної підтримки,lead
+eap-provider,eap provider,программа помощи сотрудникам,програма допомоги співробітникам,lead
+employee-recognition-program,employee recognition program,программа признания сотрудников,програма визнання співробітників,lead
+employee-wellness-program,employee wellness program,програма здоровья сотрудников,програма здоров'я співробітників,lead
+energy-consulting,energy consultant,энергетический консультант,енергетичний консультант,lead
+emu-farm,emu farmer,ферма эму,ферма ему,lead
+entrance-mat-rental,mat rental service,аренда входных ковров,оренда вхідних килимків,lead
+esports-club,esports club,киберспортивный клуб,кіберспортивний клуб,lead
+essential-oil-producer,essential oil producer,производитель эфирных масел,виробник ефірних олій,lead
+ev-conversion,ev conversion specialist,мастер по переделке авто на электромобиль,майстер з переробки авто на електромобіль,lead
+exam-proctoring,online exam proctor,сервис онлайн-прокторинга,сервіс онлайн-прокторингу,lead
+face-fitness,face fitness instructor,инструктор по фейсфитнесу,інструктор з фейсфітнесу,lead
+fencing-classes,fencing coach,тренер по фехтованию,тренер з фехтування,lead
+feed-mill,feed mill,комбикормовый завод,комбікормовий завод,lead
+fermented-foods-producer,fermented foods producer,производитель ферментированных продуктов,виробник ферментованих продуктів,lead
+first-aid-restocking,first aid cabinet restocker,сервис пополнения аптечек,сервіс поповнення аптечок,lead
+home-goods-store,home goods store,магазин товаров для дома,магазин товарів для дому,order
+learning-materials-store,learning materials shop,магазин учебных материалов,магазин навчальних матеріалів,order
+homestay-placement,homestay placement agency,агентство размещения в семьях,агентство розміщення в сім'ях,lead
+hop-farm,hop farm,хмелевая ферма,хмільова ферма,lead
+horse-clipping,horse clipping specialist,мастер по стрижке лошадей,майстер зі стрижки коней,lead
+horse-trailer-rental,horse trailer rental company,прокат прицепов для лошадей,прокат причепів для коней,lead
+horticultural-therapy,horticultural therapist,садовый терапевт,садовий терапевт,lead
+hot-tub-repair,hot tub repair technician,мастер по ремонту джакузи,майстер із ремонту джакузі,lead
+hotel-management,hotel management company,гостиничная управляющая компания,готельна керуюча компанія,lead
+ice-sculptor,ice sculptor,ледовый скульптор,скульптор із льоду,lead
+indoor-skydiving,indoor skydiving center,центр аэротрубы,центр аеротруби,lead
+industrial-air-filtration,industrial air filtration contractor,подрядчик по промышленной фильтрации воздуха,підрядник із промислової фільтрації повітря,lead
+inventory-management-service,inventory management service provider,компания по управлению запасами,компанія з управління запасами,lead
+it-asset-disposal,it asset disposal company,компания по утилизации айти-активов,компанія з утилізації айті-активів,lead
+instructional-designer,instructional designer,инструктор-дизайнер,розробник онлайн-курсів,lead
+lavender-farm,lavender farm,лавандовая ферма,лавандова ферма,lead
+motorcycle-training-school,motorcycle training school,мотошкола,мотошкола,lead
+mounted-archery,mounted archery lessons,конная стрельба из лука,кінна стрільба з лука,lead
+prop-maker,prop maker,создатель реквизита,виробник реквізиту,lead
+music-production-classes,music production classes,школа музыкального продюсирования,школа музичного продюсування,lead
+nanny-agency,nanny agency,агентство нянь,агентство нянь,lead
+nursing-exam-prep,nursing exam prep,подготовка к экзамену на медсестру,підготовка до іспиту на медсестру,lead
+fresh-pasta-maker,fresh pasta maker,производитель свежей пасты,виробник свіжої пасти,order
+oak-frame-construction,oak frame construction,строительство из дубового каркаса,будівництво з дубового каркаса,lead
+orthopedic-shoemaker,orthopedic shoemaker,ортопедический сапожник,ортопедичний чоботар,lead
+optical-lab,optical lab,оптическая лаборатория,оптична лабораторія,lead
+oxygen-bar,oxygen bar,кислородный бар,кисневий бар,lead
+pallet-manufacturer,pallet manufacturer,производитель поддонов,виробник піддонів,lead
+pet-grief-counselor,pet grief counselor,психолог по потере питомца,психолог із втрати домашньої тварини,lead
+perfume-maker,custom perfume maker,парфюмер-конструктор,парфумер-конструктор,order
+photo-retouching,photo retoucher,ретушёр фотографий,ретузер фотографій,lead
+leather-goods-repair,leather goods repairer,мастер по ремонту изделий из кожи,майстер з ремонту виробів із шкіри,lead
+leather-goods-workshop,leather goods workshop,кожевенная мастерская,шкіряна майстерня,order
+legal-billing-service,legal billing service,сервис юридического биллинга,сервіс юридичного білінгу,lead
+lego-building-classes,LEGO building class instructor,преподаватель LEGO-конструирования,викладач LEGO-конструювання,lead
+lpg-conversion,lpg conversion specialist,мастер по переоборудованию авто на газ,майстер із переобладнання авто на газ,lead
+llama-breeder,llama and alpaca breeder,заводчик лам и альпак,заводчик лам і альпак,lead
+makerspace,makerspace operator,владелец мейкерспейса,власник мейкерспейсу,lead
+mailroom-service,mailroom management provider,подрядчик по управлению почтовым отделом,підрядник з управління поштовим відділом,lead
+salon-equipment-repair,salon equipment repair technician,мастер по ремонту оборудования салонов красоты,майстер із ремонту обладнання салонів краси,lead
+medical-tourism-agency,medical tourism agency,агентство медицинского туризма,агентство медичного туризму,lead
+meditation-classes,meditation studio,студия медитации,студія медитації,lead
+mineral-rights-broker,mineral rights broker,брокер по правам на полезные ископаемые,брокер із прав на корисні копалини,lead
+rehearsal-space-rental,rehearsal space owner,владелец репетиционной базы,власник репетиційної бази,lead
+sleigh-rides,sleigh and dog sled tour operator,оператор прогулок на санях и собачьих упряжках,оператор прогулянок на санях і собачих упряжках,lead
+repossession-service,repossession service,услуга возврата залогового имущества,повернення заставленого майна,lead
+reputation-management,reputation management,управление репутацией,управління репутацією,lead
+alcohol-service-training,responsible alcohol service training,обучение ответственной продаже алкоголя,навчання відповідального продажу алкоголю,lead
+restaurant-equipment-repair,restaurant equipment repair,ремонт ресторанного оборудования,ремонт ресторанного обладнання,lead
+shopfitting,shopfitting,оснащение торговых точек,обладнання торговельних точок,lead
+regulatory-compliance-consultant,regulatory compliance consultant,консультант по регуляторному соответствию,консультант із регуляторної відповідності,lead
+reverse-engineering-service,reverse engineering service,услуга обратной разработки,послуга зворотної розробки,lead
+roller-shutter-service,roller shutter repair,ремонт рольставней,ремонт ролет,lead
+safety-equipment-supplier,safety equipment supplier,поставщик средств индивидуальной защиты,постачальник засобів індивідуального захисту,lead
+safety-training-center,safety training center,учебный центр охраны труда,навчальний центр охорони праці,lead
+salt-room-construction,salt room builder,монтаж солевых комнат,монтаж соляних кімнат,lead
+seed-processing-service,seed processing,переработка семян,переробка насіння,lead
+server-installation-maintenance,server maintenance,обслуживание серверов,обслуговування серверів,lead
+set-designer,set designer,художник-постановщик,художник-постановник,lead
+small-pet-breeder,pet breeder,заводчик домашних животных,заводник домашніх тварин,order
+sculptor,sculptor,скульптор,скульптор,lead
+snail-farm,snail farm,улитковая ферма,равликова ферма,order
+photo-walk-tours,photo walk,фотопрогулки,фотопрогулянки,lead
+piano-bar,piano bar,пиано-бар,піано-бар,lead
+picnic-area-rental,picnic area rental,аренда зоны для пикника,оренда зони для пікніка,lead
+piercing-school,piercing school,школа пирсинга,школа пірсингу,lead
+piercing-supply-store,piercing supply store,магазин товаров для пирсинга,магазин товарів для пірсингу,order
+pigeon-breeder,pigeon breeder,голубевод,голубівник,lead
+plant-disease-treatment,plant disease specialist,фитопатолог,фітопатолог,lead
+plastic-recycling,plastic recycler,переработчик пластика,переробник пластику,lead
+play-therapy,play therapist,игротерапевт,ігротерапевт,lead
+podcast-production,podcast producer,продюсер подкастов,продюсер подкастів,lead
+pony-rides,pony rides,катание на пони,катання на поні,lead
+portable-cabins,portable cabin supplier,поставщик бытовок,постачальник побутівок,lead
+portable-ice-rink-rental,portable ice rink rental company,аренда выездного ледового катка,оренда виїзного льодового катка,lead
+poultry-boarding,poultry boarding service,передержка домашней птицы,перетримка свійської птиці,lead
+poultry-equipment-supplier,poultry equipment supplier,поставщик оборудования для птицеводства,постачальник обладнання для птахівництва,lead
+prenatal-postpartum-fitness,prenatal and postpartum fitness trainer,тренер по фитнесу для беременных,тренерка з фітнесу для вагітних,lead
+product-certification,product certification service,сертификация продукции,сертифікація продукції,lead
+product-destruction-service,product destruction service,утилизация продукции,утилізація продукції,lead
+procurement-services,procurement services,услуги закупок,послуги закупівель,lead
+prosthodontist,prosthodontist,протезист,протезист,lead
+public-speaking-coaching,public speaking coach,тренер по ораторскому мастерству,тренер з ораторської майстерності,lead
+pub-crawl-tours,pub crawl tour,бар-тур,бар-тур,lead
+queue-management-systems,queue management system,система управления очередью,система керування чергою,lead
+race-car-preparation,race car preparation,подготовка гоночных автомобилей,підготовка гоночних автомобілів,lead
+race-driving-school,racing school,школа кольцевых гонок,школа кільцевих перегонів,lead
+real-estate-transaction-coordinator,real estate transaction coordinator,координатор сделок,координатор угод,lead
+regenerative-medicine-clinic,regenerative medicine clinic,клиника регенеративной медицины,клініка регенеративної медицини,lead
+sober-living-facility,sober living home,дом трезвости,будинок тверезості,lead
+soccer-school,soccer school,школа футбола,школа футболу,lead
+social-skills-classes,social skills classes,тренинг социальных навыков,тренінг соціальних навичок,lead
+software-reseller,software reseller,реселлер ПО,реселлер ПО,lead
+solar-water-heater,solar water heater installer,монтаж солнечного водонагревателя,монтаж сонячного водонагрівача,lead
+solar-panel-cleaning,solar panel cleaner,мойка солнечных панелей,мийтя сонячних панелей,lead
+staircase-installation,staircase installer,монтаж лестниц,монтаж сходів,lead
+stem-classes,STEM instructor,преподаватель STEM,викладач STEM,lead
+storm-shutters,storm shutter installer,монтажник защитных ставней,монтажник захисних віконниць,lead
+strip-club,strip club,стриптиз-клуб,стриптиз-клуб,lead
+subscription-box,subscription box company,сервис подписных коробок,сервіс коробок за підпискою,order
+subtitling,subtitler,субтитровщик,субтитрувальник,lead
+surfboard-shop,surfboard shaper,шейпер,шейпер,lead
+tank-driving-experience,tank experience operator,организатор танковых заездов,організатор танкових заїздів,lead
+tattoo-school,tattoo school,тату-школа,тату-школа,lead
+wool-fleece-supplier,wool supplier,поставщик шерсти,постачальник вовни,lead
+workflow-automation-consultant,workflow automation consultant,консультант по автоматизации процессов,консультант з автоматизації процесів,lead
+worm-farm,worm farm,ферма дождевых червей,ферма дощових черв'яків,order
+youth-mentor,youth mentor,наставник для подростков,наставник для підлітків,lead
+power-tool-repair,power tool repair,ремонт электроинструмента,ремонт електроінструмента,lead
+trash-bin-cleaning,trash bin cleaning service,мойка мусорных баков,мийка сміттєвих баків,lead
+truffle-hunting-tours,truffle hunting tours,туры на охоту за трюфелями,тури на полювання на трюфелі,lead
+urban-planning-consultant,urban planning consultant,градостроительный консультант,містобудівний консультант,lead
+va-benefits-advisor,veterans benefits advisor,консультант по льготам для ветеранов,консультант з пільг для ветеранів,lead
+gps-fleet-tracking,gps fleet tracking service,спутниковое слежение за транспортом,супутниковий моніторинг транспорту,lead
+wellness-retreat,wellness and weight loss retreat,оздоровительный ретрит для похудения,оздоровчий ретрит для схуднення,lead
+wheel-repair,alloy wheel repair specialist,мастер по ремонту дисков,майстер з ремонту дисків,lead
+wine-school,wine school,школа вина,школа вина,lead
+ice-show-production,ice show production company,продюсер ледовых шоу,продюсер крижаних шоу,lead
+indoor-dog-park,indoor dog park,крытый дог-парк,закритий дог-парк,lead
+insolvency-practitioner,insolvency practitioner,специалист по банкротству,фахівець із банкрутства,lead
+diabetes-educator,diabetes educator,педагог школы диабета,педагог школи діабету,lead
+animal-assisted-therapy,animal-assisted therapist,специалист по анималотерапии,фахівець з анімалотерапії,lead
+academic-competition-coaching,academic competition coach,тренер по олимпиадной подготовке,тренер з олімпіадної підготовки,lead
+adhd-coach,adhd coach,коуч по адгх,коуч з адгх,lead
+agricultural-ventilation,agricultural ventilation installer,монтажник сельскохозяйственной вентиляции,монтажник сільськогосподарської вентиляції,lead
+agri-cover-supplier,agricultural fabric supplier,поставщик агроткани и сеток,постачальник агротканини та сіток,lead
+angel-investment-network,angel investment network,сеть бизнес-ангелов,мережа бізнес-янголів,lead
+archery-equipment-repair,archery repair technician,мастер по ремонту луков,майстер із ремонту луків,lead
+archery-tag,archery tag operator,организатор арчери-тага,організатор арчері-тагу,lead
+asbestos-testing,asbestos inspector,инспектор по асбесту,інспектор із азбесту,lead
+business-liquidation,business liquidator,специалист по ликвидации бизнеса,спеціаліст із ліквідації бізнесу,lead
+candle-store,candle shop,магазин свечей,магазин свічок,order
+cash-transport,armored transport company,инкассаторская компания,інкасаторська компанія,lead
+affiliate-marketing,affiliate marketing agency,специалист по партнерскому маркетингу,спеціаліст із партнерського маркетингу,lead
+language-school,language school,языковая школа,мовна школа,lead
+debate-club,debate club,дебат-клуб,дебат-клуб,lead
+disability-life-skills-coach,life skills coach,коуч по жизненным навыкам,коуч з життєвих навичок,lead
+dog-park-bar,dog park bar,бар с площадкой для собак,бар із майданчиком для собак,lead
+drone-repair-service,drone repair,ремонт дронов,ремонт дронів,lead
+drone-inspection,drone inspection,обследование дронами,обстеження дронами,lead
+e-signature-service,e-signature service,сервис электронных подписей,сервіс електронних підписів,lead
+dumpling-production,dumpling production,производство пельменей,виробництво пельменів,lead
+glass-recycling,glass recycling,переработка стекла,переробка скла,lead
+grow-room-installation,grow room installation,монтаж гроу-рума,монтаж гроу-руму,lead
+handmade-rug-maker,handmade rug maker,мастер по изготовлению ковров,майстер з виготовлення килимів,order
+contract-food-service,contract caterer,кейтеринговая компания,керингова компанія,lead
+university-prep-courses,university prep tutor,репетитор для поступления в вуз,репетитор для вступу до вишу,lead
+usmle-prep-course,USMLE prep instructor,школа подготовки к USMLE,школа підготовки до USMLE,lead
+ups-installation,UPS installer,монтажник ИБП,монтажник ДБЖ,lead
+used-golf-balls,used golf ball dealer,продавец подержанных мячей для гольфа,продавець вживаних м'ячів для гольфа,order
+vehicle-history-report,vehicle history report provider,провайдер отчётов об истории автомобиля,постачальник звіту про історію авто,lead
+car-buying-agent,car buying agent,агент по покупке автомобиля,агент із купівлі автомобіля,lead
+vehicle-wrap,vehicle wrap installer,оклейка автомобиля,оклейка автомобіля,lead
+water-park,water park operator,оператор аквапарка,оператор аквапарка,lead
+water-pump-repair,well pump repair company,мастер по ремонту водяных насосов,майстер із ремонту водяних насосів,lead
+virtual-event-production,virtual event producer,продюсер виртуальных мероприятий,продюсер віртуальних заходів,lead
+utility-line-clearing,line clearance arborist,расчистка ЛЭП,розчищення ЛЕП,lead
+podcast-classes,podcast instructor,преподаватель подкастинга,викладач подкастингу,lead
+pond-supplies-store,pond supply store,магазин товаров для прудов,магазин товарів для ставків,order
+post-covid-clinic,long covid clinic,клиника постковидного синдрома,клініка постковідного синдрому,lead
+capital-raising-consultant,startup fundraising consultant,консультант по привлечению капитала,консультант із залучення капіталу,lead
+private-dog-park,private dog park,частная площадка для собак,приватний майданчик для собак,lead
+securities-compliance-consultant,securities compliance consultant,консультант по комплаенсу ценных бумаг,консультант із комплаєнсу цінних паперів,lead
+software-testing-service,software testing service,услуги тестирования ПО,послуги тестування ПЗ,lead
+quality-inspection-service,quality inspector,инспектор качества,інспектор якості,lead
+salt-cave-therapy,halotherapy center,соляная пещера,соляна печера,lead
+recipe-developer,recipe developer,разработчик рецептов,розробник рецептів,lead
+artisan-soap-maker,handmade soap maker,,,order
+stroller-repair,stroller repair,ремонт колясок,ремонт колясок,lead
+drone-roof-inspection,drone roof inspection,инспекция кровли дроном,дрон-інспекція даху,lead
+backflow-testing,backflow testing,проверка обратных клапанов,перевірка зворотних клапанів,lead
+reindeer-rental,reindeer rental,аренда оленей,оренда оленів,lead
+home-winterization,home winterization,подготовка дома к зиме,підготовка будинку до зими,lead
+data-recovery,Data recovery,Восстановление данных,Відновлення даних,lead
+jewelry-repair,Jewelry repair,Ремонт украшений,Ремонт прикрас,lead
+head-lice-removal,Head lice removal,Выведение вшей,Виведення вошей,lead
+racquet-restringing,Racquet restringing,Перетяжка ракетки,Перетягування ракетки,lead
+fishing-reel-repair,Fishing reel repair,Ремонт рыболовных катушек,Ремонт рибальських котушок,lead
+mosaic-artist,Mosaic artist,Мозаичист,Мозаїст,lead
+boiler-repair,Boiler repair,Ремонт котлов,Ремонт котлів,lead
+generator-repair,Generator repair,Ремонт генераторов,Ремонт генераторів,lead
+driving-license-exchange,Driving license exchange,Обмен водительского удостоверения,Обмін водійського посвідчення,lead
+pool-cue-repair,pool cue repair,ремонт бильярдных киев,ремонт більярдних київ,lead
+tooth-gem-studio,tooth gem studio,студия зубных украшений,студія зубних прикрас,lead
+pet-rehoming-service,pet rehoming service,служба пристройства животных,сервіс прилаштування тварин,lead
+babywearing-consultant,babywearing consultant,консультант по слингам,консультант із слінгів,lead
+pond-cleaning,pond cleaning,очистка прудов,очищення ставків,lead
+adaptive-clothing,adaptive clothing store,магазин адаптивной одежды,магазин адаптивного одягу,order
+senior-grocery-delivery,senior grocery delivery,доставка продуктов пенсионерам,доставка продуктів пенсіонерам,lead
+baseball-glove-relacing,baseball glove relacing,перетяжка бейсбольных перчаток,перетягування бейсбольних рукавичок,lead
+obituary-writing,obituary writing service,написание некрологов,написання некрологів,lead
+camouflage-net-maker,camouflage net maker,производитель маскировочных сеток,виробник маскувальних сіток,lead
+automatic-door-repair,automatic door repair,ремонт автоматических дверей,ремонт автоматичних дверей,lead
+babyproofing-service,babyproofing service,обустройство безопасного дома для детей,безпечний дім для малюка,lead
+hoarding-cleanup,hoarding cleanup,уборка квартиры накопителя,прибирання квартири накопичувача,lead
+reptile-boarding,reptile boarding,гостиница для рептилий,готель для рептилій,lead
+home-safety-assessment,home safety assessment,оценка безопасности дома,оцінка безпеки будинку,lead
+telescope-repair,telescope repair,ремонт телескопов,ремонт телескопів,lead
+custom-leather-goods,custom leather goods,кожаные изделия на заказ,шкіряні вироби на замовлення,lead
+home-doctor-visit,home doctor visit,вызов врача на дом,виклик лікаря додому,lead
+edible-image-printing,edible cake image printing,печать съедобных изображений,друк їстівних зображень,lead
+holiday-window-painter,holiday window painter,художник по праздничным витринам,художник із святкових вітрин,lead
+custom-chocolate-maker,custom chocolate maker,мастер авторского шоколада,майстер авторського шоколаду,lead
+rangoli-artist,rangoli artist,художник ранголи,художник ранголі,lead
+lantern-maker,custom lantern maker,мастер по изготовлению фонарей,майстер із виготовлення ліхтарів,lead
+bathymetric-drone-survey,bathymetric drone survey,батиметрическая съемка дроном,батиметричне знімання дроном,lead
+facade-drone-inspection,facade drone inspection,обследование фасада дроном,обстеження фасаду дроном,lead
+lead-paint-abatement,lead paint abatement contractor,подрядчик по удалению свинцовой краски,підрядник із видалення свинцевої фарби,lead
+utility-connection,Utility Connection Service,Сервис подключения коммуникаций,Сервіс підключення комунікацій,lead
+tax-number-registration,Tax Number Registration Service,Получение налогового номера,Отримання податкового номера,lead
+move-in-inventory,Move-In Inventory Service,Опись имущества при заселении,Опис майна при заселенні,lead
+medical-record-transfer,Medical Record Transfer Service,Перенос медицинской карты,Перенесення медичної карти,lead
+address-registration,Address Registration Service,Услуги прописки,Послуги прописки,lead
+police-clearance,Police Clearance Service,Справка о несудимости под ключ,Довідка про несудимість під ключ,lead
+medical-navigator,Medical Navigator,Медицинский навигатор,Медичний навігатор,lead
+city-orientation,City Orientation Service,Ориентация в новом городе,Орієнтація в новому місті,lead
+expat-bank-account,Expat Bank Account Assistance,Открытие банковского счёта иностранцу,Відкриття банківського рахунку іноземцю,lead
+digital-account-closure,Digital Account Closure Service,Закрытие цифровых счетов,Закриття цифрових рахунків,lead
+life-insurance-claim-helper,life insurance claim helper,специалист по выплатам по страхованию жизни,фахівець із виплат зі страхування життя,lead
+pension-tracing-service,pension tracing service,поиск пенсионных накоплений,пошук пенсійних накопичень,lead
+unclaimed-estate-asset-finder,unclaimed estate asset finder,поиск невостребованных активов наследства,пошук невитребуваних активів спадщини,lead
+medical-equipment-buyer,medical equipment buyer,покупатель медицинского оборудования,покупець медичного обладнання,lead
+stamp-collection-buyer,stamp collection buyer,покупатель коллекции марок,покупець колекції марок,lead
+watch-collection-buyer,watch collection buyer,покупатель коллекции часов,покупець колекції годинників,lead
+sports-memorabilia-buyer,sports memorabilia buyer,покупатель спортивных коллекционных предметов,покупець спортивних колекційних предметів,lead
+musical-instrument-appraiser,musical instrument appraiser,оценщик музыкальных инструментов,оцінювач музичних інструментів,lead
+timeshare-resale-service,timeshare resale service,компания по перепродаже таймшеров,компанія з перепродажу таймшерів,lead
+cemetery-plot-broker,cemetery plot broker,брокер по продаже мест на кладбище,брокер із продажу місць на цвинтарі,lead
+cremation-glass-artist,cremation glass artist,мастер по пепельному стеклу,майстер по пепельному склу,lead
+placenta-encapsulation,placenta encapsulation,инкапсуляция плаценты,інкапсуляція плаценти,lead
+tongue-tie-specialist,tongue-tie specialist,специалист по уздечке языка,спеціаліст з вуздечки язика,lead
+car-seat-technician,car seat technician,специалист по детским автокреслам,спеціаліст із дитячих автокрісел,lead
+cord-blood-bank,cord blood bank,банк пуповинной крови,банк пуповинної крові,lead
+newborn-home-nurse,newborn home nurse,медсестра для новорожденных на дом,медсестра для новонароджених на дім,lead
+sperm-bank,sperm bank,банк спермы,банк сперми,lead
+swingers-club,swingers club,свингер-клуб,свінгер-клуб,lead
+intercom-repair,intercom repair,ремонт домофона,ремонт домофону,lead
+atm-repair,ATM repair,ремонт банкоматов,ремонт банкоматів,lead
+solar-panel-bird-proofing,solar panel bird proofing,защита солнечных панелей от птиц,захист сонячних панелей від птахів,lead
+marine-electronics-installation,marine electronics installation,установка морской электроники,встановлення морської електроніки,lead
+charity-pickup-service,charity pickup service,вывоз вещей на благотворительность,вивіз речей на благодійність,lead
+wine-appraiser,wine collection appraiser,оценщик винной коллекции,оцінювач винної колекції,lead
+commercial-waste-sorting,commercial waste sorting,сортировка отходов для бизнеса,сортування відходів для бізнесу,lead
+employee-benefits-administration,employee benefits administration,администрирование льгот сотрудников,адміністрування пільг працівників,lead
+cloud-cost-management,cloud cost management,управление облачными расходами,управління хмарними витратами,lead
+software-license-management,software license management,управление лицензиями на ПО,управління ліцензіями на ПЗ,lead
+washroom-sanitation,washroom sanitation service,санитарная обработка туалетов,санітарна обробка вбиралень,lead
+vermicompost-seller,vermicompost seller,продавец вермикомпоста,продавець вермікомпосту,order
+tatami-restoration,tatami restoration,реставрация татами,реставрація татамі,lead
+bonsai-maintenance,bonsai maintenance,уход за бонсай,догляд за бонсай,lead
+vhs-digitization,VHS digitization,оцифровка VHS,оцифрування VHS,lead
+dashcam-installation,dashcam installation,установка видеорегистратора,встановлення відеореєстратора,lead
+wood-stove-repair,wood stove repair,ремонт дровяной печи,ремонт дров'яної печі,lead
+document-recovery,document recovery,восстановление документов,відновлення документів,lead
+construction-supervision,construction supervision,строительный контроль,будівельний контроль,lead
+heat-exchanger-flushing,heat exchanger flushing,промывка теплообменника,промивання теплообмінника,lead
+solid-fuel-boiler-servicing,solid-fuel boiler servicing,обслуживание твердотопливных котлов,обслуговування твердопаливних котлів,lead
+fermented-foods-maker,fermented foods maker,производитель ферментированных продуктов,виробник ферментованих продуктів,lead
+patent-illustrator,patent illustrator,патентный иллюстратор,патентний ілюстратор,lead
+sensory-play-kits,sensory play kit maker,производитель сенсорных наборов,виробник сенсорних наборів,order
+custom-cartography,custom map maker,карты на заказ,карти на замовлення,lead
+party-wall-surveyor,party wall surveyor,эксперт по смежным стенам,експерт зі спільних стін,lead
+lead-paint-inspection,lead paint inspector,инспектор по свинцовой краске,інспектор зі свинцевої фарби,lead
+measured-floor-plans,measured floor plans,обмерные планы помещений,обмірні плани приміщень,lead
+3d-home-tours,3D home tours,3D-туры по недвижимости,3D-тури з нерухомістю,lead
+rabbit-boarding,rabbit boarding,передержка кроликов,передержка кроликів,lead
+guinea-pig-boarding,guinea pig boarding,передержка морских свинок,передержка морських свинок,lead
+chinchilla-boarding,chinchilla boarding,передержка шиншилл,передержка шиншил,lead
+pigeon-loft-builder,pigeon loft builder,строитель голубятни,будівельник голуб'ятні,lead
+backyard-chicken-consultant,Backyard Chicken Consultant,Консультант по домашним курам,Консультант із домашніх курей,lead
+silkworm-farm,Silkworm Farm,Шелкопрядная ферма,Шовкопрядна ферма,lead
+butterfly-breeder,Butterfly Breeder,Разводчик бабочек,Розвідник метеликів,order
+beeswax-candle-maker,Beeswax Candle Maker,Мастер свечей из пчелиного воска,Майстер свічок із бджолиного воску,order
+snake-handling-course,Snake Handling Course,Курс обращения со змеями,Курс поводження зі зміями,lead
+frozen-feeder-supplier,Frozen Feeder Supplier,Поставщик замороженных кормов,Постачальник заморожених кормів,order
+axolotl-breeder,Axolotl Breeder,Разводчик аксолотлей,Розвідник аксолотлів,order
+isopod-breeder,Isopod Breeder,Разводчик изопод,Розвідник ізопод,order
+tarantula-breeder,Tarantula Breeder,Разводчик тарантулов,Розвідник тарантулів,order
+scorpion-breeder,Scorpion Breeder,Разводчик скорпионов,Розвідник скорпіонів,order
+coral-fragment-seller,Coral frag shop,Магазин коралловых фрагов,Магазин коралових фрагів,order
+live-rock-seller,Live rock supplier,Живой камень для аквариума,Живий камінь для акваріума,order
+medicinal-leech-supplier,Medicinal leech supplier,Поставщик медицинских пиявок,Постачальник медичних п'явок,lead
+maggot-therapy-supplier,Maggot therapy supplier,Поставщик личинок для лечения ран,Постачальник личинок для лікування ран,lead
+pill-dispenser-setup,Pill dispenser setup service,Установка дозатора таблеток,Встановлення дозатора таблеток,lead
+cognitive-rehabilitation,Cognitive rehabilitation,Когнитивная реабилитация,Когнітивна реабілітація,lead
+hospital-bed-setup,Hospital bed setup service,Установка больничной кровати,Встановлення лікарняного ліжка,lead
+cpap-cleaning-service,CPAP cleaning service,Чистка СИПАП аппарата,Чистка СІПАП апарата,lead
+daily-check-in-calls,daily check-in calls,служба ежедневных звонков,служба щоденних дзвінків,lead
+hospital-discharge-support,hospital discharge support,сопровождение при выписке из больницы,супровід під час виписки з лікарні,lead
+medical-appointment-escort,medical appointment escort,сопровождение на прием к врачу,супровід на прийом до лікаря,lead
+daily-money-management,daily money management,повседневное управление финансами,повсякденне управління фінансами,lead
+pension-claim-assistance,pension claim assistance,помощь в оформлении пенсии,допомога в оформленні пенсії,lead
+utility-bill-advocacy,utility bill advocacy,защита по коммунальным счетам,захист щодо комунальних рахунків,lead
+senior-scam-protection,senior scam protection,защита пожилых от мошенников,захист літніх від шахраїв,lead
+mail-sorting-service,mail sorting service,услуги сортировки почты,послуги сортування пошти,lead
+low-vision-aids,low-vision aids,товары для слабовидящих,товари для слабозорих,order
+custom-shoe-fitter,custom shoe fitter,специалист по индивидуальной обуви,спеціаліст з індивідуального взуття,lead
+music-box-repair,music box repair,ремонт музыкальных шкатулок,ремонт музичних скриньок,lead
+binocular-repair,binocular repair,ремонт биноклей,ремонт біноклів,lead
+mass-timber-installer,mass timber installer,монтаж масс-дерева,монтаж масивної деревини,lead
+habitat-bank-broker,habitat bank broker,брокер митигационных кредитов,брокер мітигаційних кредитів,lead
+solar-panel-drone-inspection,solar panel drone inspection,обследование солнечных панелей дроном,обстеження сонячних панелей дроном,lead
+private-5g-installation,private 5G installation,приватные 5G сети,приватні 5G мережі,lead
+lorawan-farm-installation,LoRaWAN farm sensor installation,установка датчиков на ферме,встановлення датчиків на фермі,lead
+robot-mower-installation,robot mower installation,установка роботов-газонокосилок,встановлення роботів-газонокосарок,lead
+lithium-battery-recycling,lithium battery recycling,переработка литиевых батарей,переробка літієвих батарей,lead
+solar-panel-recycling,solar panel recycler,переработчик солнечных панелей,переробник сонячних панелей,lead
+cold-plunge-installation,cold plunge installer,установщик холодных купелей,установлювач холодних купелей,lead
+contrast-therapy-rooms,contrast therapy room builder,строитель кабинетов контрастной терапии,будівельник кабінетів контрастної терапії,lead
+llm-answer-monitoring,LLM answer monitoring service,сервис мониторинга ответов нейросетей,сервіс моніторингу відповідей нейромереж,lead
+ai-data-licensing,AI data licensing broker,брокер лицензирования данных для ИИ,брокер ліцензування даних для ШІ,lead
+ai-search-audit,AI search visibility auditor,аудитор видимости в AI-поиске,аудитор видимості в AI-пошуку,lead
+vehicle-tracker-installation,vehicle tracking installation,установка автомобильных трекеров,встановлення автомобільних трекерів,lead
+gas-leak-service,gas leak emergency service,аварийная служба утечки газа,аварійна служба витоку газу,lead
+boiler-furnace-repair,emergency boiler and furnace repair,аварийный ремонт котлов и печей,аварійний ремонт котлів і печей,lead
+emergency-board-up,Emergency Board-Up Service,Аварийная забивка окон,Аварійне забивання вікон,lead
+customs-seizure-lawyer,Customs Seizure Lawyer,Адвокат по таможенным конфискациям,Адвокат із митних конфіскацій,lead
+ski-boot-fitting,Ski Boot Fitting,Подгонка горнолыжных ботинок,Підгонка гірськолижних черевиків,lead
+deck-sealing,Deck Staining and Sealing,Покрытие и пропитка террас,Покриття і просочення терас,lead
+drain-camera-inspection,Drain Camera Inspection,Видеоинспекция канализации,Відеоінспекція каналізації,lead
+apple-buyer,Apple Buying Point,Закупщик яблок,Закупівельник яблук,lead
+school-supply-kits,School Supply Kits,Школьные наборы,Шкільні набори,order
+scale-model-maker,Scale Model Workshop,Мастерская масштабных моделей,Майстерня масштабних моделей,lead
+custom-case-maker,Custom Case Maker,Изготовитель кейсов на заказ,Виробник кейсів на замовлення,lead
+wood-carving,wood carving workshop,мастерская резьбы по дереву,майстерня різьблення по дереву,lead
+sauna-repair,sauna repair,ремонт саун,ремонт саун,lead
+mobile-coffee-bar,mobile coffee bar,мобильная кофейня,мобільна кав'ярня,lead
+laser-cutting-service,laser cutting service,лазерная резка,лазерне різання,lead
+grave-fencing,grave fencing installer,установка оград на могилы,встановлення огорож на могили,lead
+grave-digging,grave digging service,услуги копки могил,послуги копання могил,lead
+diaper-delivery-subscription,diaper delivery subscription,подписка на доставку подгузников,підписка на доставку підгузків,order
+septic-tank-repair,septic tank repair,ремонт септиков,ремонт септиків,lead
+grout-restoration,grout restoration,восстановление межплиточных швов,відновлення міжплиткових швів,lead
+sidewalk-leveling,sidewalk leveling,выравнивание тротуаров,вирівнювання тротуарів,lead
+pump-station-repair,Pump station repair,Ремонт насосных станций,Ремонт насосних станцій,lead
+document-restoration,Document restoration,Реставрация документов,Реставрація документів,lead
+camming-equipment-store,Camming equipment store,Магазин оборудования для вебкам-моделей,Магазин обладнання для вебкам-моделей,order
+elopement-venue,Elopement venue,Площадка для камерной свадьбы,Локація для камерного весілля,lead
+plush-toy-cleaning,Plush toy cleaning,Чистка мягких игрушек,Чищення м'яких іграшок,lead
+hearse-rental,Hearse rental,Аренда катафалка,Оренда катафалка,lead
+funeral-hall-rental,Funeral hall rental,Аренда зала для прощания,Оренда зали для прощання,lead
+funeral-linen-store,funeral linen store,магазин похоронного белья,магазин поховальної білизни,order
+cremains-transport,cremains transport service,перевозка праха,перевезення праху,lead
+saddle-repair,saddle repair service,ремонт седел,ремонт сідел,lead
+directional-drilling,directional drilling contractor,подрядчик горизонтального направленного бурения,підрядник горизонтального направленого буріння,lead
+mobile-shower-rental,mobile shower trailer rental,аренда мобильных душевых,оренда мобільних душів,lead
+infant-swimming-classes,baby swimming school,школа плавания для малышей,школа плавання для малюків,lead
+school-supplies-store,school supplies store,магазин школьных принадлежностей,магазин шкільного приладдя,order
+well-cleaning,well cleaning service,очистка скважины,очищення свердловини,lead
+poultry-farming-classes,poultry farming classes,курсы разведения птицы,курси з розведення птиці,lead
+car-seat-repair,car seat repair and inspection,ремонт детского автокресла,ремонт дитячого автокрісла,lead
+intl-medication-delivery,international medication delivery,доставка лекарств из-за рубежа,доставка ліків з-за кордону,lead
+used-car-buying-consultant,used car buying consultant,консультант по покупке авто с пробегом,консультант з купівлі авто з пробігом,lead
+payment-processing-reseller,payment processing reseller,реселлер платёжных решений,реселер платіжних рішень,lead
+fuel-card-broker,fleet fuel card reseller,продажа топливных карт,продаж паливних карт,lead
+vat-recovery,VAT recovery service,возврат НДС,відшкодування ПДВ,lead
+corn-maze,corn maze,лабиринт в кукурузном поле,лабіринт у кукурудзяному полі,lead
+pumpkin-carving-service,pumpkin carving service,услуга резьбы по тыкве,послуга різьблення гарбузів,lead
+home-moisture-diagnostics,home moisture diagnostics service,диагностика влажности дома,діагностика вологості дому,lead
+solitary-bee-habitat-builder,solitary bee habitat builder,строитель домиков для одиночных пчел,будівельник будиночків для поодиноких бджіл,lead
+elder-errand-service,elder errand service,служба поручений для пожилых,служба доручень для літніх людей,lead
+telehealth-consultation,telehealth consultation,консультация врача онлайн,консультація лікаря онлайн,lead
+home-blood-testing,home blood testing,анализы крови на дому,аналізи крові вдома,lead
+shared-entrance-cleaning,shared entrance cleaning,уборка общих подъездов,прибирання спільних під'їздів,lead
+explosive-blasting,blasting contractor,подрядчик по взрывным работам,підрядник з вибухових робіт,lead
+bulk-water-delivery,bulk water delivery,доставка воды цистерной,доставка води цистерною,lead
+agri-drone-mapping,agricultural drone mapping,дроновая съемка полей,дронова зйомка полів,lead
+smart-beehive-monitoring,smart beehive monitoring,умный мониторинг ульев,розумний моніторинг вуликів,lead
+digital-asset-transfer,digital asset transfer consulting,консультации по передаче цифровых активов,консультації з передачі цифрових активів,lead
+body-armor-maker,body armor maker,изготовитель бронежилетов,виробник бронежилетів,lead
+land-demining-survey,land demining survey,обследование земли на минную опасность,обстеження землі на мінну небезпеку,lead
+bomb-shelter-builder,bomb shelter builder,строитель бомбоубежищ,будівельник бомбосховищ,lead
+frontline-evacuation-transport,evacuation minibus service,эвакуация из зоны боевых действий,евакуація з зони бойових дій,lead
+trench-candle-maker,trench candle maker,производитель окопных свечей,виробник окопних свічок,lead
+property-compensation-consultant,property compensation consultant,консультант по компенсации за недвижимость,консультант із компенсації за нерухомість,lead
+golf-club-repair,golf club repair,ремонт клюшек для гольфа,ремонт ключок для гольфу,lead
+soda-fountain-repair,soda fountain repair,ремонт газировочных фонтанов,ремонт фонтанів для газованої води,lead
+chandelier-cleaning,chandelier cleaning,чистка люстр,чищення люстр,lead
+textile-stencil-maker,textile stencil maker,изготовитель текстильных трафаретов,виробник текстильних трафаретів,lead
+rental-guarantor,rental guarantor,гарант по аренде,гарант оренди,lead
+digital-legacy-service,digital legacy service,сервис цифрового наследия,сервіс цифрової спадщини,lead
+deceased-account-closure,deceased account closure,закрытие счетов умершего,закриття рахунків померлого,lead
+archive-record-retrieval,archive record retrieval,поиск и получение архивных записей,пошук і отримання архівних записів,lead
+floor-screed,floor screed contractor,стяжка пола,стяжка підлоги,lead
+structural-shoring,structural shoring,усиление конструкций,посилення конструкцій,lead
+fuel-spill-cleanup,fuel spill cleanup,уборка разлива топлива,прибирання розливу палива,lead
+boat-dewatering,boat dewatering,откачка воды из лодки,відкачування води з човна,lead
+rabbit-meat-farm,rabbit meat farm,ферма кроликов на мясо,ферма кроликів на м'ясо,order
+kitchen-koshering,kitchen koshering,кошерование кухни,кошерування кухні,lead
+event-balcony-rental,event balcony rental,аренда балкона на мероприятие,оренда балкону на захід,lead
+cranberry-farm-tours,cranberry farm tours,экскурсии на клюквенную ферму,екскурсії на журавлину ферму,lead
+mugshot-removal,mugshot removal,удаление фото из базы задержанных,видалення фото з бази затриманих,lead
+bowyer-archery-repair,bowyer and archery repair,мастерская по изготовлению и ремонту луков,майстерня з виготовлення та ремонту луків,lead
+cooperage-barrel-repair,cooperage and barrel repair,бондарная мастерская и ремонт бочек,бондарна майстерня та ремонт бочок,lead
+ai-voice-cloning,AI voice cloning service,услуга клонирования голоса с помощью ИИ,послуга клонування голосу за допомогою ШІ,lead
+online-community-manager,online community manager,менеджер онлайн-сообщества,менеджер онлайн-спільноти,lead
+home-battery-installation,home battery storage installer,установка домашних накопителей энергии,встановлення домашніх накопичувачів енергії,lead
+vtuber-avatar-creator,VTuber avatar and rig creator,создатель аватаров и ригов VTuber,створювач аватарів і ригів VTuber,lead
+eyewash-station-service,eyewash station servicing,обслуживание станций промывки глаз,обслуговування станцій промивання очей,lead
+court-record-retrieval,court record retrieval service,получение документов из суда,отримання документів із суду,lead
+tender-documentation,tender documentation service,тендерное сопровождение,тендерний супровід,lead
+diploma-replacement,diploma replacement service,восстановление диплома,відновлення диплома,lead
+grain-bin-cleaning,grain bin cleaning service,очистка зернохранилищ,очищення зерносховищ,lead
+irrigation-pump-repair,irrigation pump repair,ремонт ирригационного насоса,ремонт насоса для зрошення,lead
+honey-extraction,honey extraction service,откачка мёда,викачування меду,lead
+pond-dredging,pond dredging service,очистка пруда,очищення ставка,lead
+forestry-mulching,forestry mulching service,мульчирование участка,мульчування ділянки,lead
+septic-leach-field-repair,Septic leach-field repair,Ремонт поля фильтрации септика,Ремонт поля фільтрації септика,lead
+ice-dam-removal,Roof ice-dam removal service,Удаление наледи с крыши,Видалення наледі з даху,lead
+custom-herbal-tea-blender,Custom herbal tea blender,Индивидуальный купаж травяного чая,Індивідуальний купаж трав'яного чаю,lead
+mushroom-grow-kits,Mushroom grow-kit seller,Продавец наборов для выращивания грибов,Продавець наборів для вирощування грибів,order
+laser-rust-removal,Laser rust removal,Лазерное удаление ржавчины,Лазерне видалення іржі,lead
+dry-ice-blasting,Dry ice blasting,Криогенная очистка сухим льдом,Кріогенне очищення сухим льодом,lead
+ozone-odor-removal,Ozone odor removal,Удаление запахов озоном,Видалення запахів озоном,lead
+trenchless-pipe-repair,Trenchless pipe repair,Бестраншейный ремонт труб,Безтраншейний ремонт труб,lead
+thermal-weed-removal,Thermal weed removal,Термическое удаление сорняков,Термічне видалення бур'янів,lead
+asphalt-sealcoating,Asphalt sealcoating,Герметизация асфальта,Герметизація асфальту,lead
+post-hole-digging,post hole digging,бурение ям под столбы,буріння ям під стовпи,lead
+mobile-axe-throwing-rental,mobile axe throwing rental,прокат мобильного тира для метания топоров,оренда мобільного тиру для метання сокир,lead
+thermal-drone-deer-recovery,thermal drone deer recovery,поиск раненого оленя тепловизионным дроном,пошук раненого оленя тепловізійним дроном,lead
+drone-stockpile-survey,drone stockpile surveying,обмер штабелей дроном,обмір штабелів дроном,lead
+sea-ash-scattering,ash scattering at sea,развеивание праха в море,розвіювання праху в морі,lead
+aquatic-weed-harvesting,aquatic weed harvesting,уборка водорослей и растительности в водоёме,прибирання водоростей і рослинності у водоймі,lead
+outdoor-gear-rental,outdoor gear rental,прокат туристического снаряжения,прокат туристичного спорядження,lead
+adaptive-fitness,adaptive fitness studio,адаптивный фитнес,адаптивний фітнес,lead
+water-filter-installation,water filter installation,установка системы фильтрации воды,встановлення системи фільтрації води,lead
+apartment-furnishing,apartment furnishing service,комплексное обустройство квартиры,комплексне облаштування квартири,lead
+septic-design,septic design service,проектирование септических систем,проєктування септичних систем,lead
+psychometric-test-preparation,psychometric test preparation,подготовка к психометрическим тестам,підготовка до психометричних тестів,lead
+yacht-registration-service,yacht registration service,регистрация яхт,реєстрація яхт,lead
+russian-speaking-pro-services,Russian-speaking PRO services,русскоязычные услуги PRO,російськомовні послуги PRO,lead
+emirates-id-renewal,Emirates ID renewal service,продление Emirates ID,продовження Emirates ID,lead
+gestoria-services,Russian-speaking gestoría services,русскоязычные услуги гестории,російськомовні послуги гесторії,lead
+medication-management,medication management service,организация приёма лекарств,організація прийому ліків,lead
+senior-benefits-assistance,senior benefits assistance,помощь с оформлением льгот пожилым,допомога з оформленням пільг літнім,lead
+bee-swarm-removal,bee swarm removal,удаление пчелиных роёв,видалення бджолиних роїв,lead
+beeswax-rendering,beeswax rendering,переработка воска,переробка воску,lead
+saddle-fitting,saddle fitting,подбор и подгонка седла,підбір і підгонка сідла,lead
+horse-blanket-repair,horse blanket repair,ремонт попон для лошадей,ремонт попон для коней,lead
+chicken-coop-cleaning,chicken coop cleaning,уборка курятников,прибирання курників,lead
+butterfly-release,butterfly release service,выпуск бабочек,випуск метеликів,lead
+pond-fish-transport,koi and pond fish transport,перевозка карпов кои и рыб для пруда,перевезення коропів кої та риб для ставка,lead
+organ-tuner,organ tuning,настройка органа,налаштування органу,lead
+wildfire-smoke-filtration,wildfire smoke air filtration,фильтрация воздуха от дыма при пожарах,фільтрація повітря від диму під час пожеж,lead
+trial-exhibit-preparation,Trial exhibit preparation service,Служба подготовки судебных экспонатов,Служба підготовки судових експонатів,lead
+medical-records-retrieval,Medical records retrieval service,Служба получения медицинских документов,Служба отримання медичних документів,lead
+professional-licensing-application-service,Professional licensing application service,Служба оформления профессиональных лицензий,Служба оформлення професійних ліцензій,lead
+va-claims-agent,Veterans disability claims agent,Агент по заявкам ветеранов на инвалидность,Агент із заявок ветеранів на інвалідність,lead
+prior-authorization-appeals,Prior authorization appeal service,Служба обжалования предварительной авторизации,Служба оскарження попередньої авторизації,lead
+ce-marking-consultant,CE technical file consultancy,Консультант по техническому досье CE,Консультант із технічного досьє CE,lead
+halal-certification-consultant,Halal certification consultancy,Консультант по халяль-сертификации,Консультант із халяль-сертифікації,lead
+government-contractor-registration,Government contractor registration service,Служба регистрации государственных подрядчиков,Служба реєстрації державних підрядників,lead
+stroller-cleaning,Baby stroller deep-cleaning service,Глубокая чистка детских колясок,Глибоке чищення дитячих візків,lead
+school-readiness-assessment,school readiness assessment,оценка готовности к школе,оцінювання готовності до школи,lead
+copper-cookware-retinning,copper cookware retinning,лужение медной посуды,лудіння мідного посуду,lead
+charcuterie-maker,charcuterie maker,мастер шаркутери,майстер шаркутері,order
+custom-cushion-maker,custom cushion maker,изготовитель подушек на заказ,виробник подушок на замовлення,lead
+concrete-decor-maker,concrete decor maker,изготовитель бетонного декора,виробник бетонного декору,lead
+board-game-prototyping,board game prototyping,прототипирование настольных игр,прототипування настільних ігор,lead
+woodturned-pen-maker,woodturned pen maker,мастер деревянных ручек,майстер дерев'яних ручок,lead
+lampshade-maker,custom lampshade workshop,ателье абажуров,ательє абажурів,lead
+custom-pet-collars,custom dog collar and leash maker,мастер индивидуальных ошейников и поводков,майстер індивідуальних нашийників і повідків,lead
+mobile-welding,mobile welding service,выездная сварочная служба,виїзна зварювальна служба,lead
+commercial-dishwasher-rental,commercial dishwasher rental and chemical supply,аренда промышленных посудомоечных машин и поставка химии,оренда промислових посудомийних машин і постачання хімії,lead
+sanitary-bin-service,sanitary bin service,обслуживание санитарных урн,обслуговування санітарних урн,lead
+parts-washer-service,parts washer rental and service,аренда и обслуживание моек деталей,оренда та обслуговування мийок деталей,lead
+mobile-bath-laundry-service,mobile bath and laundry service,передвижная баня и прачечная,пересувна лазня і пральня,lead
+anti-drone-system-installation,anti-drone system installation,установка антидроновых систем,встановлення антидронових систем,lead
+bomb-shelter-ventilation,bomb shelter ventilation and heating,вентиляция и отопление бомбоубежищ,вентиляція та опалення бомбосховищ,lead
+vehicle-armoring,vehicle armoring,бронирование автомобилей,бронювання автомобілів,lead
+cricket-bat-repair,cricket bat repair,ремонт крикетных бит,ремонт крикетних біт,lead
+saw-blade-sharpening,saw blade sharpening,заточка пильных дисков,заточка пильних дисків,lead
+line-boring,on-site line boring,расточка на выезде,розточування на виїзді,lead
+low-voltage-wiring,low-voltage wiring,монтаж слаботочных систем,монтаж слабострумових систем,lead
+ostrich-farm,ostrich farm,страусиная ферма,страусина ферма,lead
+dog-show-handler,dog show handler,хендлер для выставки собак,хендлер для виставки собак,lead
+hedgehog-breeder,hedgehog breeder,заводчик декоративных ёжиков,заводчик декоративних їжаків,order
+fossil-preparation,fossil preparation,препаровка ископаемых,препарування викопних,lead
+energy-compliance-assessor,energy compliance assessor,инженер по энергосертификации,інженер з енергосертифікації,lead
+building-control-inspector,building control inspector,инспектор строительного контроля,інспектор будівельного контролю,lead
+heat-recovery-ventilation-installer,heat recovery ventilation installer,монтажник вентиляции с рекуперацией,монтажник вентиляції з рекуперацією,lead
+airtightness-tester,airtightness tester,испытатель герметичности зданий,випробувач герметичності будівель,lead
+wig-repair,wig repair specialist,мастер по ремонту париков,майстер із ремонту перук,lead
+dental-grillz-maker,dental grillz maker,мастер по изготовлению грилзов,майстер із виготовлення грилзів,lead
