@@ -1,12 +1,12 @@
 # Google Ads for solar companies: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $100 in the US, £120 in the UK, 90 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $100 in the US, £120 in the UK, 90 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $63 | $53 | $100 | $190 | $4.50–$7.40 | $300 |
 | United Kingdom | £77 | £65 | £120 | £230 | £3.40–£5.50 | £360 |

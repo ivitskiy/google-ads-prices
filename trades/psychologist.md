@@ -1,12 +1,12 @@
 # Google Ads for therapists: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $74 in the US, £130 in the UK, 150 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $74 in the US, £130 in the UK, 150 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $46 | $35 | $74 | $160 | $4.10–$7.30 | $220 |
 | United Kingdom | £83 | £63 | £130 | £280 | £3.30–£5.80 | £390 |

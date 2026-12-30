@@ -1,12 +1,12 @@
 # Google Ads for chiropractors: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $78 in the US, £81 in the UK, 100 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $78 in the US, £81 in the UK, 100 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $48 | $36 | $78 | $170 | $3.80–$6.80 | $230 |
 | United Kingdom | £50 | £38 | £81 | £170 | £1.90–£3.50 | £240 |

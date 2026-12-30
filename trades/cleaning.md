@@ -1,12 +1,12 @@
 # Google Ads for cleaning companies: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $75 in the US, £51 in the UK, 67 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $75 in the US, £51 in the UK, 67 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $47 | $40 | $75 | $140 | $6.70–$11 | $220 |
 | United Kingdom | £32 | £27 | £51 | £98 | £2.90–£4.60 | £150 |

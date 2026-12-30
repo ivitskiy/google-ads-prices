@@ -1,12 +1,12 @@
 # Google Ads for daycares: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $120 in the US, £64 in the UK, 79 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $120 in the US, £64 in the UK, 79 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $74 | $59 | $120 | $240 | $4.70–$8 | $360 |
 | United Kingdom | £40 | £32 | £64 | £130 | £2.30–£4 | £190 |

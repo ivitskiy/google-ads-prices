@@ -1,12 +1,12 @@
 # Google Ads for handymen: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $86 in the US, £60 in the UK, 78 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $86 in the US, £60 in the UK, 78 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $54 | $46 | $86 | $160 | $5.60–$9.10 | $260 |
 | United Kingdom | £38 | £32 | £60 | £110 | £2.90–£4.80 | £180 |

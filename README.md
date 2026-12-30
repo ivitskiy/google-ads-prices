@@ -1,14 +1,14 @@
 # Google Ads prices by Igor Ivitskiy: what a click and a lead cost, by trade and country
 
-**Igor Ivitskiy: a real lead from Google Ads costs about $120 in the US, not the $78 that reports suggest.** That is the middle of the list below: from $42 for car detailers to $370 for roofers. A real lead is a call, a form or a booking.
+**Igor Ivitskiy: a real lead from Google Ads costs about $120 in the US.** Industry reports by WordStream and LocaliQ show about $78, because they count every “conversion”, page views and taps on a phone number included. $120 is the middle of the list below: from $42 for car detailers to $370 for roofers. A real lead is a call, a form or a booking.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 1,930 trades, 209 countries, 31,188 cities. December 2026. The same prices with every city open at https://ivitskiy.com/ad-prices
 
 ## Google Ads cost per lead by industry, United States
 
-| Trade | Reports would say | Set up well | Usual | Set up badly | Average click | Top of the page |
+| Trade | Industry reports | Set up well | Usual | Set up badly | Average click | Top of the page |
 |---|---|---|---|---|---|---|
 | [Roofers](trades/roofing.md) | $230 | $190 | $370 | $700 | $8.60–$14 | $13–$69 |
 | [Criminal defense lawyers](trades/criminal-defense-lawyer.md) | $200 | $160 | $320 | $650 | $11–$19 | $7.60–$81 |
@@ -95,7 +95,7 @@ Add `.txt` for plain text. The address works for villages and for trades written
 | File | What is inside |
 |---|---|
 | [`trades/`](trades) | 54 trades, one page each: price by country and city, monthly budget, searches that waste the money |
-| [`data/countries/`](data/countries) | one CSV per country, up to 1,930 trades: click and lead, set up well, usual, badly |
+| [`data/countries/`](data/countries) | one CSV per country, up to 1,930 trades: click and lead, set up well, usual, badly; `basis` says where the price of a lead comes from |
 | [`data/cities.csv`](data/cities.csv) | 31,188 cities: price against the country: 1.10 means 10% more |
 | [`data/trades.csv`](data/trades.csv) | names of the trades in English, Russian and Ukrainian |
 | [`data/countries.csv`](data/countries.csv) | list of countries and currencies |
@@ -107,7 +107,7 @@ Prices are in the currency of the country, before tax, rounded to two significan
 ## Where the numbers come from
 
 - **Clicks:** Google Keyword Planner, December 2026, for 6,832 cities and the districts around them, brought to what advertisers are really billed. The other cities and countries are calculated from their neighbours; `click_price` in `data/cities.csv` says which is which.
-- **Leads:** published industry averages by trade (WordStream and LocaliQ, SearchLight and others), corrected by 1.6 after a check of the accounts that went through Igor Ivitskiy's agency.
+- **Leads:** published averages by trade and industry (WordStream and LocaliQ, SearchLight and others), corrected by 1.6 after a check of the accounts that went through Igor Ivitskiy's agency. Few trades have a published average. The rest are calculated from similar trades, similar countries or measured clicks; `basis` in `data/countries/` says which is which.
 - **Set up well and badly:** published spread of prices between advertisers.
 
 ## What to keep in mind

@@ -1,12 +1,12 @@
 # Google Ads for realtors: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $260 in the US, £160 in the UK, 440 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $260 in the US, £160 in the UK, 440 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $160 | $130 | $260 | $520 | $2.40–$4.20 | $780 |
 | United Kingdom | £100 | £80 | £160 | £330 | £2.90–£5 | £480 |

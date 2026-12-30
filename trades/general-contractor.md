@@ -1,12 +1,12 @@
 # Google Ads for contractors: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $250 in the US, £120 in the UK, 200 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $250 in the US, £120 in the UK, 200 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $150 | $130 | $250 | $470 | $4.50–$7.40 | $750 |
 | United Kingdom | £74 | £62 | £120 | £220 | £2.60–£4.30 | £360 |

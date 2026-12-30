@@ -1,12 +1,12 @@
 # Google Ads for gyms: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $85 in the US, £60 in the UK, 160 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $85 in the US, £60 in the UK, 160 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $53 | $40 | $85 | $180 | $3.70–$6.50 | $260 |
 | United Kingdom | £38 | £28 | £60 | £130 | £1.40–£2.50 | £180 |

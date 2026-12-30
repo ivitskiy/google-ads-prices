@@ -1,12 +1,12 @@
 # Google Ads for orthodontists: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $110 in the US, £83 in the UK, 100 CAD in Canada. Industry reports would say 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $110 in the US, £83 in the UK, 100 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
 
-Why reports say less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
 
 ## Price by country
 
-| Country | Reports would say | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $72 | $54 | $110 | $240 | $6.60–$12 | $330 |
 | United Kingdom | £52 | £39 | £83 | £180 | £3.30–£5.70 | £250 |
