@@ -99,6 +99,7 @@ Add `.txt` for plain text. The address works for villages and for trades written
 | [`data/cities.csv`](data/cities.csv) | 31,188 cities: price against the country: 1.10 means 10% more |
 | [`data/trades.csv`](data/trades.csv) | names of the trades in English, Russian and Ukrainian |
 | [`data/countries.csv`](data/countries.csv) | list of countries and currencies |
+| [`ai-answers`](ai-answers) | what ChatGPT, Gemini and Google AI Mode said about the same 54 US trades on 31 December 2026: 162 answers in full |
 
 Price in a city ≈ price in `data/countries/{country}.csv` × `times_country_price` in `data/cities.csv`. The website also adds the trade's own difference in that city, so its number can be a little different.
 
