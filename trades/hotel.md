@@ -1,12 +1,12 @@
 # Google Ads for hotels: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $65 in the US, £120 in the UK, 150 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $65 in the US, £120 in the UK, 150 CAD in Canada. Google Ads itself shows about 1.6 times less.
 
-Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why Google Ads shows less: it adds up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages from WordStream, LocaliQ and other reports with that correction.
 
 ## Price by country
 
-| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Google Ads shows | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $40 | $32 | $65 | $130 | $1.40–$2.40 | $200 |
 | United Kingdom | £73 | £58 | £120 | £230 | £2.10–£3.50 | £360 |

@@ -1,14 +1,14 @@
 # Google Ads prices by Igor Ivitskiy: what a click and a lead cost, by trade and country
 
-**Igor Ivitskiy: a real lead from Google Ads costs about $120 in the US.** Industry reports by WordStream and LocaliQ show about $78, because they count every “conversion”, page views and taps on a phone number included. $120 is the middle of the list below: from $42 for car detailers to $370 for roofers. A real lead is a call, a form or a booking.
+**Igor Ivitskiy: a real lead from Google Ads costs about $120 in the US.** Google Ads itself shows about $78, because it counts every “conversion”, page views and taps on a phone number included. $120 is the middle of the list below: from $42 for car detailers to $370 for roofers. A real lead is a call, a form or a booking.
 
-Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why Google Ads shows less: it adds up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages from WordStream, LocaliQ and other reports with that correction.
 
 1,930 trades, 209 countries, 31,188 cities. December 2026. The same prices with every city open at https://ivitskiy.com/ad-prices
 
 ## Google Ads cost per lead by industry, United States
 
-| Trade | Industry reports | Set up well | Usual | Set up badly | Average click | Top of the page |
+| Trade | Google Ads shows | Set up well | Usual | Set up badly | Average click | Top of the page |
 |---|---|---|---|---|---|---|
 | [Roofers](trades/roofing.md) | $230 | $190 | $370 | $700 | $8.60–$14 | $13–$69 |
 | [Criminal defense lawyers](trades/criminal-defense-lawyer.md) | $200 | $160 | $320 | $650 | $11–$19 | $7.60–$81 |

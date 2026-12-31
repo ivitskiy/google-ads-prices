@@ -1,12 +1,12 @@
 # Google Ads for towing companies: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $64 in the US, £56 in the UK, 57 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $64 in the US, £56 in the UK, 57 CAD in Canada. Google Ads itself shows about 1.6 times less.
 
-Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why Google Ads shows less: it adds up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages from WordStream, LocaliQ and other reports with that correction.
 
 ## Price by country
 
-| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Google Ads shows | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $40 | $34 | $64 | $120 | $4.60–$7.50 | $190 |
 | United Kingdom | £35 | £30 | £56 | £100 | £4.30–£7 | £170 |

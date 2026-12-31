@@ -1,12 +1,12 @@
 # Google Ads for beauticians: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $110 in the US, £79 in the UK, 83 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $110 in the US, £79 in the UK, 83 CAD in Canada. Google Ads itself shows about 1.6 times less.
 
-Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why Google Ads shows less: it adds up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages from WordStream, LocaliQ and other reports with that correction.
 
 ## Price by country
 
-| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Google Ads shows | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $71 | $55 | $110 | $230 | $6.30–$11 | $330 |
 | United Kingdom | £49 | £38 | £79 | £160 | £2.30–£4 | £240 |

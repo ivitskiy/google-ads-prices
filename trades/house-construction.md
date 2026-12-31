@@ -1,12 +1,12 @@
 # Google Ads for home builders: what a lead costs
 
-Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $160 in the US, £87 in the UK, 140 CAD in Canada. Industry reports by WordStream and LocaliQ show about 1.6 times less.
+Igor Ivitskiy counts only calls, forms and bookings: a lead costs about $160 in the US, £87 in the UK, 140 CAD in Canada. Google Ads itself shows about 1.6 times less.
 
-Why those reports show less: they add up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages with that correction.
+Why Google Ads shows less: it adds up everything an advertiser marked as a conversion, page views and taps on a phone number included. In the accounts that went through Igor Ivitskiy's agency a lead cost about 1.6 times more once those were taken out. So the prices here are industry averages from WordStream, LocaliQ and other reports with that correction.
 
 ## Price by country
 
-| Country | Industry reports | Set up well | Usual | Set up badly | A click | Alarm line |
+| Country | Google Ads shows | Set up well | Usual | Set up badly | A click | Alarm line |
 |---|---|---|---|---|---|---|
 | United States | $100 | $86 | $160 | $310 | $3.30–$5.40 | $480 |
 | United Kingdom | £54 | £46 | £87 | £160 | £2.10–£3.50 | £260 |
